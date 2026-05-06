@@ -1,0 +1,1592 @@
+[
+  {
+    "examType": "KAOYAN",
+    "year": 2025,
+    "difficulty": 1,
+    "title": "The Evolution of Cognitive Training",
+    "content": "The concept of cognitive training, often referred to as “brain training,” has gained considerable attention in both scientific circles and the popular media. While early studies suggested that computerized games designed to enhance memory or attention could yield significant benefits, more rigorous recent research has tempered these claims. A 2020 meta-analysis published in *Nature Reviews Neuroscience* examined over 100 randomized controlled trials and found that while participants typically improve on the specific tasks they practice, this improvement rarely transfers to untrained cognitive domains. For instance, individuals who practiced memory games showed marked gains in those games but demonstrated no notable improvement in general problem-solving or fluid intelligence. This phenomenon, known as “near transfer,” contrasts with the “far transfer” that proponents initially hoped for.\n\nThe reasons for this limitation are multifaceted. One prominent explanation is the specificity of neural pathways: the brain strengthens connections used during a particular activity but does not automatically rewire itself for broader cognitive enhancement. Furthermore, the expectation that brief daily sessions of gaming can counteract age-related decline or boost intellectual capacity may be unrealistic. Nevertheless, researchers emphasize that cognitive training is not entirely useless. It may serve as a valuable tool for rehabilitation in clinical populations, such as patients recovering from stroke, where repeated practice of impaired functions can aid recovery. The key takeaway, therefore, is that cognitive training should be viewed as a targeted exercise rather than a universal panacea for mental acuity.",
+    "questions": [
+      {
+        "question": "According to the passage, what is the main limitation of current cognitive training programs?",
+        "options": [
+          "They are too expensive for most people to afford.",
+          "They only improve performance on the specific tasks practiced.",
+          "They cause more harm than good in healthy individuals.",
+          "They have not been tested in any scientific studies."
+        ],
+        "correctIndex": 1,
+        "explanation": "文章第三句指出，虽然参与者在特定任务上有所提高，但这种提高很少转移到未训练的认知领域。因此，主要限制是它只改善练习过的具体任务，选项B正确。A（太贵）、C（有害）、D（未经科学测试）均未在文中提及或与原文相反。"
+      },
+      {
+        "question": "The term “near transfer” in the passage most likely means ____.",
+        "options": [
+          "the improvement is limited to similar tasks",
+          "the skills are transferred to all cognitive areas",
+          "the training effect is long-lasting",
+          "the benefits are shared across different age groups"
+        ],
+        "correctIndex": 0,
+        "explanation": "文中“‘near transfer’（近迁移）与‘far transfer’（远迁移）”对比，且前文说明提高很少转移到未训练的认知领域，故“近迁移”指改善局限于相似任务。选项A正确。B（所有认知领域）是远迁移的特点而非近迁移；C（持久）和D（跨年龄）文中未提及。"
+      },
+      {
+        "question": "What does the author suggest about cognitive training for stroke patients?",
+        "options": [
+          "It is completely ineffective for their recovery.",
+          "It should replace other rehabilitation methods.",
+          "It can be useful as a targeted rehabilitation tool.",
+          "It carries significant risks for clinical populations."
+        ],
+        "correctIndex": 2,
+        "explanation": "文章倒数第三句提到，“在临床人群（如中风康复患者）中，重复练习受损功能可以帮助恢复”，因此认知训练可作为有针对性的康复工具，选项C正确。A（完全无效）、B（取代其他方法）、D（有重大风险）均与原文不符。"
+      },
+      {
+        "question": "The author's overall attitude towards cognitive training can be described as ____.",
+        "options": [
+          "enthusiastic support",
+          "skeptical dismissal",
+          "balanced caution",
+          "indifferent neutrality"
+        ],
+        "correctIndex": 2,
+        "explanation": "作者既指出了认知训练的局限性（缺乏远迁移），又肯定了其在康复中的价值，最后总结应将其视为“有针对性的练习而非万能药”。这种态度是平衡且谨慎的，选项C正确。A（热情支持）忽略其局限，B（怀疑否定）忽略其价值，D（漠不关心）与文章分析态度相反。"
+      }
+    ]
+  },
+  {
+    "examType": "KAOYAN",
+    "year": 2025,
+    "difficulty": 2,
+    "title": "The Illusion of Connectivity in Digital Workplaces",
+    "content": "In recent years, the proliferation of digital communication tools has transformed the modern workplace, promising unprecedented levels of connectivity and collaboration. However, a growing body of research suggests that this constant connectivity may be counterproductive, fostering a culture of performative busyness rather than genuine productivity. According to a study published in the Journal of Organizational Behavior, employees who frequently use instant messaging and collaborative platforms report higher levels of stress and lower job satisfaction, largely due to the expectation of immediate responses. This phenomenon, termed \"response pressure,\" creates an environment where employees feel compelled to appear constantly available, often at the expense of deep, focused work.\n\nThe irony is that while these tools were designed to streamline communication, they often fragment attention and dilute cognitive resources. A worker might spend hours each day switching between emails, chats, and virtual meetings, leaving little time for tasks requiring sustained concentration. Dr. Emily Chen, a cognitive psychologist at Stanford University, argues that this \"digital multitasking\" is a misnomer; the human brain is not wired to process multiple streams of information simultaneously without a significant drop in efficiency. Instead, she advocates for structured \"offline\" periods, where employees disconnect from digital tools to engage in solitary, uninterrupted work.\n\nMoreover, the emphasis on visibility—being seen as responsive and engaged—can lead to what sociologists call \"symbolic productivity.\" This occurs when employees prioritize activities that signal effort over those that yield actual results. For instance, a manager might value the rapid replies in a group chat over the careful analysis of a quarterly report. Consequently, organizational cultures that celebrate constant connectivity risk undermining the very efficiency they seek to enhance, fostering burnout and reducing overall performance.",
+    "questions": [
+      {
+        "question": "The primary purpose of the first paragraph is to",
+        "options": [
+          "A. introduce the concept of 'response pressure' as a key drawback of digital tools",
+          "B. argue that digital communication tools always reduce workplace productivity",
+          "C. describe the benefits of connectivity in modern organizational settings",
+          "D. challenge the research findings on employee stress and satisfaction"
+        ],
+        "correctIndex": 0,
+        "explanation": "第一段首先描述了数字通信工具带来的表面好处，但随即通过研究指出这种持续连接可能适得其反，并引出了 'response pressure'（响应压力）这一概念。选项A准确概括了段落的重点：引出核心负面概念。选项B中的'always'过于绝对，与原文中'promising unprecedented levels'的承认不符；选项C与段落后半部分的否定态度矛盾；选项D与原文引用的研究结果相反，作者并未质疑这些发现。"
+      },
+      {
+        "question": "The word 'misnomer' (line 2, paragraph 2) most closely means",
+        "options": [
+          "A. a misleading term",
+          "B. a technical definition",
+          "C. a common practice",
+          "D. a scientific hypothesis"
+        ],
+        "correctIndex": 0,
+        "explanation": "第二段中，Dr. Emily Chen认为'数字多任务处理'这种说法是misnomer。上文说明人脑无法有效同时处理多信息流，因此'数字多任务'这个术语实际上并不准确，具有误导性。选项A'misleading term'（误导性术语）符合语境。选项B'技术定义'、C'常见做法'、D'科学假设'均不贴合'称呼错误或不恰当'的语义。"
+      },
+      {
+        "question": "According to the passage, 'symbolic productivity' refers to",
+        "options": [
+          "A. activities that signal hard work but do not contribute to substantive outcomes",
+          "B. the efficient production of symbols in digital communication",
+          "C. a method for measuring employee performance in virtual teams",
+          "D. the tendency to prioritize long-term projects over immediate tasks"
+        ],
+        "correctIndex": 0,
+        "explanation": "第三段明确解释'symbolic productivity'是一种现象：员工优先选择能显示忙碌和响应性的活动（如快速回复群聊），而非真正产生实际结果的深度工作（如谨慎分析报告）。选项A'表示努力工作但无实质成果的活动'与此吻合。选项B曲解了'symbol'的含义；选项C文中未提测量方法；选项D与原文相反，象征性生产恰恰优先短期可见行为而非长期任务。"
+      },
+      {
+        "question": "What can be inferred about the author's attitude toward digital communication tools in the workplace?",
+        "options": [
+          "A. The author views them as inherently harmful and recommends their removal.",
+          "B. The author is cautiously critical, noting negative side effects while acknowledging their intended benefits.",
+          "C. The author is neutral and presents only the benefits for balance.",
+          "D. The author regards them as essential for modern productivity."
+        ],
+        "correctIndex": 1,
+        "explanation": "文章开头承认数字工具承诺'前所未有的连接和协作'，但随后通过研究指出其弊端如压力、专注力碎片化，并建议有组织地安排离线时间。这表明作者并非全盘否定，而是保持谨慎批评的态度，既看到初衷好，也强调负面副作用。选项A'彻底有害并建议去除'过于极端；选项C'只呈现好处'与全文基调相反；选项D'认为对现代生产力不可或缺'与文中批评性论调不符，作者更主张结构化管理而非无保留倡导。"
+      }
+    ]
+  },
+  {
+    "examType": "KAOYAN",
+    "year": 2025,
+    "difficulty": 3,
+    "title": "The Ethical Dilemmas of Digital Remembrance",
+    "content": "The proliferation of digital technologies has fundamentally altered the human experience of memory and legacy. Where once the physical artifacts of a life—photographs, letters, personal effects—would naturally degrade over time, we now inhabit a world where our digital footprints, from social media profiles to cloud-stored documents, are potentially immortal. This permanence, while offering unprecedented opportunities for historical preservation and personal reflection, presents a profound ethical conundrum: how should we manage the digital remains of the deceased? The emerging field of ‘digital thanatology’ grapples with this very question, exploring the intersection of death, technology, and data rights. A central point of contention revolves around posthumous privacy. While an individual may have explicitly consented to data collection and use during their lifetime, the absence of explicit directives for what happens to that data after death creates a legal and moral vacuum. Relatives, often pursuing a desire to maintain a connection with the departed, may find themselves locked out of accounts by strict privacy policies, or conversely, forced to confront painful digital archives they are unable to curate. Furthermore, the capacity of artificial intelligence to ‘reanimate’ the deceased through chatbots trained on their personal data introduces a new dimension of psychological and existential risk. Such ‘griefbots’, while perhaps offering solace in the short term, risk commodifying grief and distorting the natural process of mourning, raising unsettling questions about authenticity, consent, and the very definition of a human life’s narrative. As technology companies formulate their own policies and legal frameworks struggle to keep pace, society must engage in a critical dialogue about whether the right to be forgotten should, in some circumstances, extend beyond the grave, thereby challenging our most fundamental assumptions about identity and memory in the digital age.",
+    "questions": [
+      {
+        "question": "According to the first paragraph, what is the primary ethical challenge posed by the 'immortality' of digital data?",
+        "options": [
+          "The technical difficulty of preserving digital data indefinitely.",
+          "The inability of family members to access the deceased's accounts.",
+          "The lack of clear protocols for managing the digital assets of the deceased.",
+          "The high financial cost of maintaining digital archives."
+        ],
+        "correctIndex": 2,
+        "explanation": "文章第一段明确指出，数字数据的永久性（‘potentially immortal’）带来了深刻的伦理难题（‘a profound ethical conundrum’），即‘如何管理死者的数字遗存’（‘how should we manage the digital remains of the deceased?’）。选项C‘缺乏管理死者数字资产的明确协议’准确概括了这一核心挑战。选项A（技术困难）和D（高昂成本）未在文中提及。选项B（家属无法访问账户）是文中提到的一个具体困境例子，但并非第一段总结性的‘首要伦理挑战’。"
+      },
+      {
+        "question": "The word 'posthumous' in the context of 'posthumous privacy' (Paragraph 1) most probably means",
+        "options": [
+          "related to digital privacy during one's lifetime.",
+          "concerning the privacy rights of a person after their death.",
+          "a legal term for privacy policies of technology companies.",
+          "relating to the public disclosure of personal information."
+        ],
+        "correctIndex": 1,
+        "explanation": "根据上下文，‘posthumous privacy’讨论的是个人去世后其数据如何处理的问题，前文提及‘how should we manage the digital remains of the deceased’，后文提到‘after death’。因此‘posthumous’意为‘死后的’。选项A（生前）与文意相反。选项C和D虽然与隐私话题相关，但不符合‘posthumous’在这一语境下的具体含义。"
+      },
+      {
+        "question": "What is the author's primary concern regarding Artificial Intelligence's ability to 'reanimate' the deceased?",
+        "options": [
+          "It provides an effective long-term solution for grief management.",
+          "It represents an unbiased and faithful reproduction of the deceased's personality.",
+          "It poses risks to the authenticity of grief and the natural mourning process.",
+          "It is a technology that is currently too expensive and unreliable for widespread use."
+        ],
+        "correctIndex": 2,
+        "explanation": "文中提到‘griefbots’‘risk commodifying grief and distorting the natural process of mourning, raising unsettling questions about authenticity’。选项C‘对悲伤的真实性和自然哀悼过程构成风险’与这些担忧完全一致。选项A（有效的长期解决方案）与作者认为的‘distorting’（扭曲）和‘risk’（风险）的负面态度相悖。选项B（无偏差、忠实的再现）与文中提出的‘authenticity’（真实性）问题冲突。选项D（昂贵且不可靠）属于技术实现层面的问题，但文中更侧重于伦理和心理影响。"
+      },
+      {
+        "question": "What is the author’s overall attitude towards the current state of managing digital remains?",
+        "options": [
+          "Optimistic about the potential of digital legacy planning.",
+          "Deeply skeptical and critical of technology companies' policies.",
+          "Urgent and cautionary, highlighting the need for societal dialogue.",
+          "Disinterested, presenting the issue as a purely academic debate."
+        ],
+        "correctIndex": 2,
+        "explanation": "作者在结尾呼吁‘society must engage in a critical dialogue’，并指出法律框架难以跟上步伐，强调‘必须进行批判性对话’，表现出紧迫感和警示态度。选项C‘紧迫并带有警示性，强调需要进行社会对话’准确反映了这种语气。选项A（乐观）和D（冷漠）与文末呼吁行动的紧迫感不符。选项B（对科技公司政策的深刻怀疑和批评）虽然文中提到了一些问题（如账户访问冲突），但作者的主要态度不是批评个别公司，而是对整个现状及社会应对不足的忧虑。"
+      }
+    ]
+  },
+  {
+    "examType": "KAOYAN",
+    "year": 2024,
+    "difficulty": 1,
+    "title": "The Challenge of Detecting Art Forgery in the Digital Age",
+    "content": "The task of authenticating works of art has become increasingly complex in the modern era, not solely due to the sophistication of forgers, but also because of the sheer volume of art circulating in the global market. Traditionally, connoisseurship—a deep, intuitive understanding of an artist’s technique and style—was the primary tool for identifying fakes. However, this method is inherently subjective. What one expert considers a telling inconsistency, another might dismiss as a minor anomaly. To address this, science has entered the fray. Techniques such as pigment analysis, X-radiography, and dendrochronology can provide objective data, revealing anachronistic materials or construction methods that betray a forgery. Yet, even scientific authentication is not foolproof. Forgers have become adept at using period-appropriate materials, and a single scientific test can be misleading if not interpreted within a broader context. The most robust approach, therefore, is a synthesis of the two: the nuanced perspective of the art historian combined with the empirical evidence of the scientist. This interdisciplinary collaboration, while time-consuming and expensive, offers the best defense against the rising tide of expertly crafted fakes that threaten the integrity of the art world. Ultimately, the battle against forgery is a constant race of wits, where each new detection method inevitably spawns a more ingenious method of deception.",
+    "questions": [
+      {
+        "question": "The primary challenge in authenticating art in the modern era is attributed to ______.",
+        "options": [
+          "A. the increasing skill of forgers and the high volume of art in the market",
+          "B. the complete unreliability of traditional connoisseurship",
+          "C. the lack of funding for scientific authentication techniques",
+          "D. the fact that forgers exclusively use ancient materials"
+        ],
+        "correctIndex": 0,
+        "explanation": "文章第一句明确指出，现代艺术认证之所以变得复杂，不仅因为伪造者的技术高超，还因为全球市场上流通的艺术品数量巨大。选项A准确概括了这两个原因。选项B的'完全不可靠'过于绝对，原文只说传统方法有主观性；选项C的'缺乏资金'无中生有；选项D的'只使用古代材料'与文中'使用符合时代的材料'相悖。"
+      },
+      {
+        "question": "The word “anachronistic” (Paragraph 1) most probably means ______.",
+        "options": [
+          "A. belonging to a different time period",
+          "B. extremely valuable",
+          "C. aesthetically pleasing",
+          "D. chemically unstable"
+        ],
+        "correctIndex": 0,
+        "explanation": "Anachronistic意为'年代错误的'或'不合时宜的'。在语境中，科学分析可以揭示出'anachronistic materials'，即那些不属于作品声称创作年代的材料，从而暴露赝品。选项A'属于不同时期的'符合这个含义。选项B'极其珍贵的'、C'审美上令人愉悦的'、D'化学性质不稳定的'都与上下文无关。"
+      },
+      {
+        "question": "According to the author, the most effective way to combat art forgery is to ______.",
+        "options": [
+          "A. rely exclusively on advanced scientific methods",
+          "B. combine art historical expertise with scientific evidence",
+          "C. train more connoisseurs in traditional techniques",
+          "D. reduce the number of art transactions globally"
+        ],
+        "correctIndex": 1,
+        "explanation": "文章明确提到'最稳健的方法是两者的综合'（the most robust approach...is a synthesis of the two），即艺术史学家的细腻视角与科学家的经验证据相结合。选项B'将艺术史专业知识与科学证据相结合'是这一观点的准确转述。选项A'只依靠科学方法'与作者强调的综合方法相悖；选项C'培训更多传统鉴定专家'仅仅强调了一方面；选项D'减少全球艺术品交易量'在文中没有提及。"
+      },
+      {
+        "question": "What can be inferred from the last sentence of the passage?",
+        "options": [
+          "A. The fight against forgery is a losing battle with no solution in sight.",
+          "B. Technology will eventually make forgery impossible.",
+          "C. The struggle between forgers and authenticators is a dynamic and ongoing process.",
+          "D. Scientific authentication is the ultimate answer to the forgery problem."
+        ],
+        "correctIndex": 2,
+        "explanation": "最后一句指出'每出现一种新的检测方法，就必然会催生出一种更巧妙的欺骗手段'（each new detection method inevitably spawns a more ingenious method of deception），这体现了伪造者与鉴定者之间此消彼长、不断演进的动态博弈过程。选项C'伪造者与鉴定者之间的斗争是一个动态且持续的过程'准确表达了这一推断。选项A'必败之战且无解'过于悲观，原文并未断言战争失败；选项B'技术最终让伪造不可能'与原文'越发巧妙的欺骗'矛盾；选项D'科学鉴定是终极答案'与作者提倡的综合方法相悖。"
+      }
+    ]
+  },
+  {
+    "examType": "KAOYAN",
+    "year": 2024,
+    "difficulty": 2,
+    "title": "The Paradox of Virtual Collaboration",
+    "content": "The rapid shift to remote work has prompted a reevaluation of the dynamics of virtual collaboration. While digital tools promise flexibility and efficiency, recent studies suggest that they may inadvertently impede the kind of spontaneous innovation that fuels organizational growth. This paradox arises from the very nature of online interactions, which tend to be more structured and less conducive to the serendipitous exchange of ideas. For instance, a study published in *Nature* found that teams working in the same physical space produced more novel patents compared to their remote counterparts, largely because of informal, unplanned conversations that occur in hallways or over coffee. Such encounters, often dismissed as trivial, are in fact critical for cross-pollination of knowledge across different domains.\n\nMoreover, the reliance on video conferencing and messaging platforms can lead to 'collaborative overload,' where employees spend an excessive amount of time in meetings, leaving little room for deep, focused work. This phenomenon is exacerbated by the blurring of boundaries between work and personal life, a hallmark of the digital age. However, proponents of virtual work argue that these challenges can be mitigated through deliberate design of collaboration protocols, such as rotating meeting facilitators or scheduling 'open office hours' for informal chats.\n\nThe key takeaway is that virtual collaboration is not inherently inferior; rather, it requires a conscious rethinking of how teams interact. As organizations navigate this new terrain, they must balance the benefits of digital connectivity with the need for unstructured creative spaces. The challenge lies not in the technology itself but in the human capacity to adapt and innovate within these constraints.",
+    "questions": [
+      {
+        "question": "The word 'serendipitous' (para. 1) most probably means _____.",
+        "options": [
+          "A. unexpected but beneficial",
+          "B. carefully planned",
+          "C. highly competitive",
+          "D. technically efficient"
+        ],
+        "correctIndex": 0,
+        "explanation": "本题考查词汇理解。'serendipitous' 源自 'serendipity'，意指意外发现有趣或有价值事物的能力。在文中，它描述的是线上互动缺乏那种偶然的、但却是有益的思想交流（spontaneous innovation 和 unplanned conversations）。选项 A 'unexpected but beneficial'（意外但有益）准确对应了这层含义。选项 B 'carefully planned' 与原文的 'unplanned' 相反；C 'highly competitive' 文中未提及竞争；D 'technically efficient' 是‘技术高效’，与上下文不符。"
+      },
+      {
+        "question": "According to the passage, the main drawback of virtual collaboration is that it _____.",
+        "options": [
+          "A. reduces the frequency of informal idea exchanges",
+          "B. increases the cost of communication technology",
+          "C. encourages employees to work longer hours",
+          "D. decreases the quality of patent applications"
+        ],
+        "correctIndex": 0,
+        "explanation": "本题考查细节理解。第一段指出，虚拟协作'阻碍了那种能推动组织增长的突发创新'（impede the kind of spontaneous innovation），原因在于线上互动'结构性强、不利于偶然的思想交流'（more structured and less conducive to the serendipitous exchange of ideas）。接着以'走廊上的闲聊'为例，说明这种非正式交流的重要性。因此选项 A '减少了非正式思想交流的频率' 正确。选项 B '增加通信技术成本' 文中未提及；C '鼓励员工加班' 虽然第二段提到工作生活界限模糊，但并非主要弊端；D '降低专利申请质量' 过于绝对，原文仅说远程团队创新专利较少，未评价质量。"
+      },
+      {
+        "question": "The phrase 'collaborative overload' (para. 2) refers to _____.",
+        "options": [
+          "A. too many collaborative activities hindering independent work",
+          "B. an excess of digital tools making work inefficient",
+          "C. the mental strain caused by constant virtual meetings",
+          "D. the difficulty of managing multiple projects simultaneously"
+        ],
+        "correctIndex": 0,
+        "explanation": "本题考查短语理解。第二段明确提出，'协作过载'指的是员工在会议上花费过多时间，以至于没有足够时间进行深度、专注的工作（leaving little room for deep, focused work）。选项 A '过多的协作活动妨碍了独立工作' 准确概括了这一含义。选项 B '数字工具过多导致工作效率低下' 偏离了'会议时间过多'的核心；C '持续虚拟会议造成的精神压力' 虽然可能相关，但文中强调的是时间分配问题而非精神压力；D '同时管理多个项目的困难' 文中未提及多项目管理。"
+      },
+      {
+        "question": "What is the author's attitude toward the future of virtual collaboration?",
+        "options": [
+          "A. Optimistic but cautious",
+          "B. Skeptical and critical",
+          "C. Indifferent and neutral",
+          "D. Pessimistic and resigned"
+        ],
+        "correctIndex": 0,
+        "explanation": "本题考查作者态度。最后一段指出，虚拟协作'并非天生低劣，而是需要有意识地重新思考团队互动方式'（not inherently inferior; rather, it requires a conscious rethinking）。作者既肯定了数字化连接的优势（benefits of digital connectivity），又强调了需要平衡非正式创意空间（balance with the need for unstructured creative spaces），并认为挑战在于人的适应与创新能力（human capacity to adapt and innovate）。这体现了一种'乐观但谨慎'的态度——乐观是因为看到可能性，谨慎是因为认识到需要主动调整。选项 B '怀疑且批评' 与文中'可以由好的设计缓解'的论述不符；C '冷漠中立' 与作者积极提出建议的立场矛盾；D '悲观且无奈' 与最后一句'人类有能力适应和创新'的积极基调相悖。"
+      }
+    ]
+  },
+  {
+    "examType": "KAOYAN",
+    "year": 2024,
+    "difficulty": 3,
+    "title": "Social Media's Impact on Democratic Discourse: The Illusion of Authenticity",
+    "content": "The proliferation of social media platforms has fundamentally altered the landscape of political communication, creating what scholars term an \"illusion of authenticity.\" This phenomenon arises when algorithms prioritize engagement over accuracy, leading users to perceive emotionally charged content as inherently credible. Unlike traditional media, which operated under gatekeeping mechanisms that filtered out overtly partisan or factually questionable material, social media allows unverified claims to circulate freely, often amplified by like-minded communities. \n\nRecent psychological research suggests that the amygdala, the brain's emotion-processing center, responds more vigorously to information that triggers outrage or fear. Social media algorithms exploit this neural tendency, curating feeds that maximize emotional arousal while minimizing exposure to dissenting viewpoints. Consequently, users inhabit \"echo chambers\" that reinforce preexisting beliefs, blurring the line between informed opinion and manipulated sentiment. \n\nThe implications for democratic discourse are profound. As Timothy Snyder poignantly notes, \"the precondition for democracy is a shared commitment to facts.\" When emotionally manipulated falsehoods masquerade as authentic expression, citizens lose the common ground necessary for rational deliberation. Moreover, the ephemeral nature of viral content—here today, algorithmically suppressed tomorrow—undermines accountability. Politicians can exploit this temporality, issuing inflammatory statements that circulate widely without leaving a permanent record subject to fact-checking. \n\nAddressing this predicament requires more than algorithmic tweaks. It demands a reimagining of digital citizenship, where users cultivate critical skepticism toward content that feels viscerally true. Media literacy initiatives must go beyond flagging obvious falsehoods to probing the psychological roots of our vulnerability to misinformation. Only by deconstructing the illusion can we reclaim civic space for substantive debate.",
+    "questions": [
+      {
+        "question": "The phrase \"illusion of authenticity\" (Para. 1) most likely refers to",
+        "options": [
+          "A. the tendency of online users to trust content that evokes strong emotions regardless of its truthfulness",
+          "B. the fake accounts designed to impersonate real people on social media platforms",
+          "C. the advertising strategies that mimic organic user-generated content",
+          "D. the artificial intelligence tools that generate realistic-looking news articles"
+        ],
+        "correctIndex": 0,
+        "explanation": "正确选项A。第一段指出，算法优先考虑参与度而非准确性，导致用户将情感上强烈的内内容视为可信，这就是‘真实性幻觉’的本质。B选项‘假账户’过于具体，且原文未提及；C选项‘广告策略’偏离主题；D选项‘AI生成新闻’文中无依据。"
+      },
+      {
+        "question": "According to the passage, how do social media algorithms affect users' perception of information?",
+        "options": [
+          "A. They reduce exposure to contradictory viewpoints while intensifying emotional reactions.",
+          "B. They screen content through rigorous fact-checking before showing it to users.",
+          "C. They encourage dialogue between opposing political camps.",
+          "D. They provide balanced newsfeeds by alternating different perspectives."
+        ],
+        "correctIndex": 0,
+        "explanation": "正确选项A。第二段明确写道：算法‘策划推送以最大化情感唤醒，同时最小化异见观点的曝光’，即减少矛盾意见并强化情感反应。B选项‘严格事实核查’与原文相反；C选项‘促进对话’和D选项‘提供平衡信息流’均与‘回音室效应’的描述矛盾。"
+      },
+      {
+        "question": "The author mentions Timothy Snyder (Para. 3) primarily to",
+        "options": [
+          "A. emphasize that factual consensus is essential for democratic functioning",
+          "B. criticize modern politicians for ignoring established facts",
+          "C. illustrate how viral content distorts public memory",
+          "D. argue that social media has made factual debate impossible"
+        ],
+        "correctIndex": 0,
+        "explanation": "正确选项A。引文‘民主的前提是对事实的共识’直接支持观点：情感操纵的假新闻破坏理性讨论所需的基础。B选项‘批评政客’虽在文中提及，但引用斯奈德的核心目的是强调‘事实基础’的重要性；C选项‘扭曲记忆’是补充论据而非引用目的；D选项‘使辩论不可能’过于绝对，原文强调削弱而非完全消除理性辩论。"
+      },
+      {
+        "question": "What solution does the author propose for the problem discussed?",
+        "options": [
+          "A. Cultivating users' ability to critically examine content that feels emotionally resonant.",
+          "B. Implementing stronger algorithmic filters to remove emotionally charged posts.",
+          "C. Increasing penalties for politicians who spread unverified information.",
+          "D. Restoring traditional media gatekeeping through government regulation."
+        ],
+        "correctIndex": 0,
+        "explanation": "正确选项A。最后一段提出‘数字公民素养需要培养对感觉上真实的内容的批判性怀疑’，这与A选项一致。B选项‘加强算法过滤’与原文‘需要超越算法调整’矛盾；C选项‘惩罚政客’文中未提及；D选项‘恢复传统媒体把关机制’不准确，作者强调个人认知转变而非制度回归。"
+      }
+    ]
+  },
+  {
+    "examType": "KAOYAN",
+    "year": 2023,
+    "difficulty": 1,
+    "title": "The Lasting Impact of Early Education on Cognitive Development",
+    "content": "Early childhood education has long been recognized as a critical factor in shaping cognitive development. A recent study published in the Journal of Educational Psychology has provided new evidence on how the quality of early learning environments can have a lasting impact on academic achievement and even brain structure. Researchers followed a cohort of children from preschool through young adulthood, assessing their cognitive skills and educational outcomes. The study found that those who attended high-quality preschool programs not only performed better on standardized tests but also exhibited differences in brain development related to memory and attention. These findings underscore the importance of investing in early education, particularly for children from disadvantaged backgrounds, who stand to benefit the most from such interventions. However, the study also noted that the benefits of early education are not automatic; they depend on the consistent quality of the educational environment as well as subsequent learning opportunities. This nuanced understanding challenges policymakers to consider not just the provision of early education but also its quality and continuity.",
+    "questions": [
+      {
+        "question": "According to the passage, what is the main finding of the study?",
+        "options": [
+          "A. High-quality preschool education has long-term positive effects on cognitive development and brain structure.",
+          "B. All preschool programs lead to improved academic performance.",
+          "C. Brain development is solely determined by early education.",
+          "D. Disadvantaged children do not benefit from early education."
+        ],
+        "correctIndex": 0,
+        "explanation": "选项A正确，因为文章明确指出，高质量学前教育对认知发展和大脑结构有持久影响。选项B错误，因为文章强调益处取决于教育质量，并非所有学前项目都有效。选项C错误，因为文章未说大脑发展仅由早期教育决定。选项D错误，因为文章特别指出弱势儿童受益最大。"
+      },
+      {
+        "question": "What does the study suggest about the benefits of early education?",
+        "options": [
+          "A. They are automatic and guaranteed for all children.",
+          "B. They depend on consistent quality and subsequent learning opportunities.",
+          "C. They are only evident in standardized test scores.",
+          "D. They diminish over time without intervention."
+        ],
+        "correctIndex": 1,
+        "explanation": "选项B正确，因为文章明确说益处取决于教育环境的持续质量和后续学习机会。选项A错误，因为文章否定自动受益的观点。选项C错误，因为益处还包括大脑发展。选项D错误，因为文章未提及益处随时间减少，而是强调持续性。"
+      },
+      {
+        "question": "Why does the passage mention 'children from disadvantaged backgrounds'?",
+        "options": [
+          "A. To show that they are less likely to attend preschool.",
+          "B. To argue that they need different types of education.",
+          "C. To highlight that they benefit most from high-quality early education.",
+          "D. To criticize the lack of funding for their education."
+        ],
+        "correctIndex": 2,
+        "explanation": "选项C正确，因为文章明确指出弱势儿童从高质量学前教育中受益最大。选项A错误，文章未讨论入学率。选项B错误，文章未主张不同教育类型。选项D错误，文章未批评资金问题，而是强调投资重要性。"
+      },
+      {
+        "question": "What is the author's attitude towards the implications of the study?",
+        "options": [
+          "A. Skeptical, questioning the validity of the findings.",
+          "B. Supportive, emphasizing the need for policy changes.",
+          "C. Neutral, simply presenting the research without opinion.",
+          "D. Critical, focusing on the limitations of the study."
+        ],
+        "correctIndex": 2,
+        "explanation": "选项C正确，文章通篇以中性语气报道研究结果，未表达个人观点或批评。选项A错误，作者没有质疑研究有效性。选项B错误，虽然提到政策含义，但语调中立，未强烈主张变革。选项D错误，文章未主要讨论局限性。"
+      }
+    ]
+  },
+  {
+    "examType": "KAOYAN",
+    "year": 2023,
+    "difficulty": 2,
+    "title": "The Digital Dilemma of Higher Education",
+    "content": "The rapid digitization of higher education has sparked a contentious debate about its implications for academic integrity and the quality of learning. Proponents argue that online platforms democratize access to knowledge, allowing students from remote areas to engage with world-class institutions. However, recent studies have revealed a troubling paradox: while digital tools enhance flexibility and convenience, they may inadvertently undermine critical thinking skills that traditional classrooms cultivate. For instance, the ease of accessing information online can discourage deep engagement with complex texts, as students often rely on search engines to provide quick answers rather than grappling with original sources. Moreover, the shift to virtual exams has exacerbated cheating, with some institutions reporting a 300% increase in plagiarism cases. This has led to a growing schism between techno-optimists, who view these developments as inevitable evolutionary steps, and pedagogical traditionalists, who advocate for a return to face-to-face instruction. The central question, therefore, is not whether technology should be integrated into education, but how to harness its potential without sacrificing the core values of academic rigor and intellectual independence. As universities grapple with these challenges, some have begun experimenting with hybrid models that combine online resources with in-person seminars, seeking a middle ground that maximizes both access and academic depth.",
+    "questions": [
+      {
+        "question": "What is the main concern raised about digitization in higher education?",
+        "options": [
+          "A. It may reduce students' ability to think deeply and critically.",
+          "B. It makes education less accessible to remote students.",
+          "C. It leads to a decline in the use of traditional textbooks.",
+          "D. It increases the cost of higher education."
+        ],
+        "correctIndex": 0,
+        "explanation": "正确答案是A。文章明确指出'while digital tools enhance flexibility... they may inadvertently undermine critical thinking skills'，即数字化可能削弱批判性思维能力。B选项与文中'democratize access'相悖；C和D选项文中未提及。"
+      },
+      {
+        "question": "The word 'schism' in the passage most likely means:",
+        "options": [
+          "A. debate",
+          "B. division",
+          "C. agreement",
+          "D. confusion"
+        ],
+        "correctIndex": 1,
+        "explanation": "正确答案是B。'schism'意为分裂或分歧，文中描述技术乐观派与传统教学派之间的对立，因此'division'最符合语境。A选项'debate'虽相关，但不如'division'准确；C和D选项意义相反。"
+      },
+      {
+        "question": "What does the author suggest about the future of education?",
+        "options": [
+          "A. It will completely revert to face-to-face instruction.",
+          "B. It should fully embrace digital tools without reservation.",
+          "C. It may adopt a blended approach combining online and offline methods.",
+          "D. It will abandon online platforms due to cheating concerns."
+        ],
+        "correctIndex": 2,
+        "explanation": "正确答案是C。文章最后一句提到'universities have begun experimenting with hybrid models that combine online resources with in-person seminars'，表明混合模式是探索方向。A和B选项过于极端；D选项与文中'inevitable evolutionary steps'的观点相左。"
+      },
+      {
+        "question": "The passage mentions a 300% increase in plagiarism cases primarily to illustrate:",
+        "options": [
+          "A. the effectiveness of digital surveillance tools.",
+          "B. the growth of online education enrollment.",
+          "C. the negative consequence of shifting to virtual exams.",
+          "D. the changing definition of academic integrity."
+        ],
+        "correctIndex": 2,
+        "explanation": "正确答案是C。文中使用'Moreover, the shift to virtual exams has exacerbated cheating'引出这一数据，目的是说明线上考试加剧了作弊问题，即数字化的负面影响。A选项与事实相反；B和D选项不直接相关。"
+      }
+    ]
+  },
+  {
+    "examType": "KAOYAN",
+    "year": 2023,
+    "difficulty": 3,
+    "title": "The Epistemological Dilemma of Algorithmic Governance",
+    "content": "The proliferation of algorithmic decision-making in public administration has engendered a profound epistemological crisis that challenges the foundational principles of democratic accountability. While proponents extol the efficiency and objectivity of data-driven governance, critics contend that the opacity of machine learning models—often characterized as “black boxes”—systematically undermines the transparency required for legitimate authority. This tension is not merely technical but philosophical: when algorithms adjudicate matters ranging from criminal sentencing to credit allocation, they instantiate normative values that remain obscured from public scrutiny. The Aristotelian concept of phronesis, or practical wisdom, which traditionally informed administrative discretion, is increasingly supplanted by statistical correlations that lack contextual sensitivity. Furthermore, the reliance on historical data perpetuates systemic biases, as algorithms trained on past decisions inevitably encode the prejudices embedded therein. This creates a feedback loop where discriminatory patterns are reinforced rather than rectified. Policymakers thus face a dilemma: either accept the efficiency gains of algorithmic automation at the cost of accountability, or insist on interpretable models that may sacrifice predictive accuracy. Some scholars propose a hybrid approach, advocating for “algorithmic impact assessments” that compel disclosure of model logic, yet such measures often prove inadequate given the proprietary nature of commercial algorithms. Ultimately, the challenge lies in reconciling the technical imperatives of machine learning with the deliberative norms of democratic governance, a reconciliation that demands not only computational literacy but a reimagining of democratic theory itself. The stakes are high, for as algorithms assume greater authority, the very meaning of public reason stands to be transformed.",
+    "questions": [
+      {
+        "question": "The author suggests that the primary problem with algorithmic decision-making in governance is that it",
+        "options": [
+          "A. significantly reduces administrative efficiency.",
+          "B. obscures the normative values embedded in its operations.",
+          "C. relies on outdated philosophical concepts like phronesis.",
+          "D. requires specialized computational literacy to be understood."
+        ],
+        "correctIndex": 1,
+        "explanation": "正确答案是B。文章第一段提到“黑箱”算法的不透明性削弱了合法权威所需的透明度，第二句明确说算法“instantiate normative values that remain obscured from public scrutiny”（将规范性价值具体化，但这些价值却避开了公众的审视）。A项错误，因为文章承认算法提高了效率（efficiency gains）。C项错误，文章指出phronesis被统计学替代，但并未说phronesis过时，而是强调传统行政智慧被取代。D项过于狭窄，文章主要讨论民主问责问题，而非单纯的理解要求。"
+      },
+      {
+        "question": "According to the passage, the feedback loop created by algorithmic governance refers to",
+        "options": [
+          "A. the continuous improvement of algorithm accuracy over time.",
+          "B. the reinforcement of discriminatory patterns through biased data.",
+          "C. the interaction between policymakers and algorithm developers.",
+          "D. the cycle of efficiency gains and accountability losses."
+        ],
+        "correctIndex": 1,
+        "explanation": "正确答案是B。文章明确指出：“This creates a feedback loop where discriminatory patterns are reinforced rather than rectified.”（这形成了一个反馈循环，歧视性模式被强化而非纠正）。前文提到历史数据编码了既有偏见，因此算法基于这些数据会加深偏见。A项歪曲了循环的含义，这里不是优化而是恶化。C项无中生有。D项虽然提及效率和问责的张力，但“反馈循环”特指偏见强化，并非泛指这一张力。"
+      },
+      {
+        "question": "The author’s attitude toward the “hybrid approach” (paragraph 1) can best be described as",
+        "options": [
+          "A. unequivocal endorsement.",
+          "B. cautious optimism.",
+          "C. skeptical criticism.",
+          "D. neutral description."
+        ],
+        "correctIndex": 2,
+        "explanation": "正确答案是C。文章在提到“algorithmic impact assessments”时，使用了“yet such measures often prove inadequate given the proprietary nature of commercial algorithms”（然而，考虑到商业算法的专有性质，这些措施往往不足）。这一评价表明作者认为该方案有严重缺陷，持怀疑批评态度。A项“明确支持”与文意相反。B项“谨慎乐观”不符合“inadequate”的消极语气。D项“中性描述”不准确，因为作者明确表达了其不足。"
+      },
+      {
+        "question": "The passage implies that reconciling algorithmic governance with democratic norms requires",
+        "options": [
+          "A. abandoning machine learning models for more interpretable ones.",
+          "B. a fundamental rethinking of democratic theory.",
+          "C. prioritizing predictive accuracy over transparency.",
+          "D. increasing public investment in algorithm development."
+        ],
+        "correctIndex": 1,
+        "explanation": "正确答案是B。文章结尾指出：“the reconciliation demands not only computational literacy but a reimagining of democratic theory itself”（这种调和不仅要求计算素养，还需要重新构想民主理论本身）。这表明需要根本性的理论重构。A项过于极端，文章并未主张完全放弃机器学习。C项与作者批评方向相反。D项未提及，文章关注的是治理与民主价值，并非投资。"
+      }
+    ]
+  },
+  {
+    "examType": "KAOYAN",
+    "year": 2022,
+    "difficulty": 1,
+    "title": "The Impact of Digitalization on Workplace Collaboration",
+    "content": "The rapid digitalization of the workplace has fundamentally altered how employees interact and collaborate. While proponents highlight increased efficiency and flexibility, critics warn of a potential erosion of deep interpersonal connections that underpin effective teamwork. A growing body of research suggests that the shift towards virtual communication tools, such as instant messaging and video conferencing, often prioritizes speed over substance, leading to what sociologists term 'ambient virtual presence'—a state where team members are constantly available but rarely truly engaged. This phenomenon, while facilitating the rapid exchange of information, can paradoxically hinder the development of trust and shared understanding, which typically require non-verbal cues and spontaneous, informal interactions found in physical offices. Furthermore, the blurring of boundaries between work and personal life, exacerbated by constant connectivity, has been linked to increased stress and burnout, particularly among younger workers who may lack strategies to manage these demands. However, organizations that intentionally design their digital collaboration strategies, incorporating both synchronous and asynchronous methods and fostering a culture of mindful communication, appear to mitigate these negative effects. Such a balanced approach recognizes that technology is a tool, not a substitute for the fundamental human need for meaningful connection, and that the most productive teams often combine digital efficiency with intentional opportunities for deeper, more personal interaction. The challenge for modern management, therefore, lies not in rejecting digital tools, but in mastering their use to cultivate both efficiency and genuine human connection within the workforce.",
+    "questions": [
+      {
+        "question": "The term 'ambient virtual presence' (line 5) is used to describe a situation where",
+        "options": [
+          "A. employees are constantly connected yet emotionally disconnected.",
+          "B. virtual communication tools completely replace face-to-face meetings.",
+          "C. digital technology enhances the speed of collaborative decision-making.",
+          "D. team members are always busy and have no time for personal interaction."
+        ],
+        "correctIndex": 0,
+        "explanation": "文章第4-5行提到‘a state where team members are constantly available but rarely truly engaged’，这与选项A（“员工始终在线，但情感上并不投入”）相符。B项说虚拟工具完全取代面对面会议，原文未体现‘完全取代’。C项描述的是效率提升，但该术语形容的是现象而非效果。D项‘总是很忙’与原文‘constantly available’不符。"
+      },
+      {
+        "question": "According to the passage, a major drawback of digital collaboration is its tendency to",
+        "options": [
+          "A. increase the risk of information overload.",
+          "B. weaken the formation of trust and mutual understanding.",
+          "C. make younger workers more prone to isolation.",
+          "D. reduce the amount of informal socializing among colleagues."
+        ],
+        "correctIndex": 1,
+        "explanation": "第6-7句明确指出‘can paradoxically hinder the development of trust and shared understanding’，即阻碍信任和共同理解的形成，对应选项B。A项‘信息过载’文中未直接提及。C项‘年轻员工更易孤立’是文章提到的另一个现象（压力与倦怠），但并非数字协作的主要缺点。D项‘减少非正式社交’虽可能隐含但不如B直接对应原文。"
+      },
+      {
+        "question": "What does the author suggest about organizations that adopt balanced strategies?",
+        "options": [
+          "A. They experience higher levels of employee stress.",
+          "B. They completely abandon virtual communication tools.",
+          "C. They can reduce the negative effects of digitalization.",
+          "D. They prioritize efficiency over interpersonal relationships."
+        ],
+        "correctIndex": 2,
+        "explanation": "第8-9行提到‘organizations that intentionally design... appear to mitigate these negative effects’，即缓解数字化带来的负面影响，对应选项C。A项完全相反，原文说这类组织能减少压力。B项‘完全放弃虚拟工具’与‘balanced approach’（平衡方法）矛盾。D项‘优先效率而非人际关系’与原文强调的‘结合效率与深度互动’不符。"
+      },
+      {
+        "question": "Which of the following best summarizes the main idea of the passage?",
+        "options": [
+          "A. Digital tools are harmful to workplace relationships and should be used minimally.",
+          "B. The success of digital collaboration depends on how organizations manage its use.",
+          "C. Younger workers are more vulnerable to the negative impacts of digitalization.",
+          "D. Virtual communication is less effective than face-to-face interaction in all contexts."
+        ],
+        "correctIndex": 1,
+        "explanation": "文章核心观点：数字化既有优势也有弊端，关键在于如何管理（有意设计策略、平衡各种方法），对应B项。A项过于极端（‘有害’、‘应少用’），文章并非全盘否定数字化。C项只是文中的一个细节，非主旨。D项‘在所有情境下都不如面对面’绝对化，且原文未支持这一论断。"
+      }
+    ]
+  },
+  {
+    "examType": "KAOYAN",
+    "year": 2022,
+    "difficulty": 2,
+    "title": "The Paradox of Digital Detox",
+    "content": "In an era where digital devices have become extensions of our own bodies, the concept of ‘digital detox’ has emerged as both a lifestyle trend and a subject of academic scrutiny. The term refers to a period during which an individual refrains from using electronic devices such as smartphones and computers, often with the intention of reducing stress or improving social connections. Proponents argue that constant connectivity fragments attention, diminishes deep thinking, and erodes genuine interpersonal relationships. However, a growing body of research suggests that the solution may not be as straightforward as unplugging entirely. Studies have shown that for many individuals, particularly those in knowledge-based professions, the anxiety associated with being uncontactable can outweigh the benefits of reduced screen time. Moreover, social media platforms, often vilified for promoting superficial engagement, also serve as vital avenues for maintaining long-distance relationships and accessing support networks. The paradox lies in the fact that the very tools causing distress are also essential for modern functioning. Thus, rather than advocating for complete abstinence, some scholars propose ‘digital mindfulness’—a more nuanced approach that involves intentional and selective use of technology. This perspective acknowledges that technology is neither inherently good nor bad, but its impact depends largely on context and usage patterns. As one researcher put it, ‘The problem is not the tool, but the relationship we cultivate with it.’",
+    "questions": [
+      {
+        "question": "What is the main argument of the passage regarding digital detox?",
+        "options": [
+          "A. It is an impractical solution that fails to address the underlying issues of technology use.",
+          "B. It should be replaced by a more balanced approach called digital mindfulness.",
+          "C. It is entirely effective for reducing stress and improving social connections.",
+          "D. It is unnecessary because technology does not cause any real problems."
+        ],
+        "correctIndex": 1,
+        "explanation": "文章的核心论点是，完全的数字戒断（digital detox）可能并非最佳解决方案，而提倡一种更平衡的‘数字正念’（digital mindfulness）方法。作者指出，技术本身并非有问题，而是我们与其的关系需要调整。选项B准确反映了这一观点。选项A错在完全否定数字戒断的价值；选项C过于绝对；选项D歪曲了文章对技术负面影响的认可。"
+      },
+      {
+        "question": "The word ‘vilified’ in the passage most likely means:",
+        "options": [
+          "A. praised",
+          "B. criticized",
+          "C. ignored",
+          "D. misunderstood"
+        ],
+        "correctIndex": 1,
+        "explanation": "‘vilified’的意思是‘被诋毁’或‘被批评’。文中提到社交媒体平台常因促进肤浅互动而被‘vilified’，这与‘criticized’（批评）的含义一致。‘praised’（赞扬）是反义词；‘ignored’（忽视）和‘misunderstood’（误解）均不准确。"
+      },
+      {
+        "question": "According to the passage, what is one potential downside of complete digital detox for knowledge professionals?",
+        "options": [
+          "A. It may increase their screen time.",
+          "B. It could lead to anxiety from being unreachable.",
+          "C. It improves their deep thinking abilities.",
+          "D. It strengthens their interpersonal relationships."
+        ],
+        "correctIndex": 1,
+        "explanation": "文中明确指出‘for many individuals, particularly those in knowledge-based professions, the anxiety associated with being uncontactable can outweigh the benefits of reduced screen time’，因此完全戒断可能导致因无法被联系而产生的焦虑。选项B正确。选项A与戒断的目的相反；选项C和D是戒断可能带来的好处，而非缺点。"
+      },
+      {
+        "question": "What does the researcher’s quotation in the last sentence suggest?",
+        "options": [
+          "A. Technology should be abandoned entirely.",
+          "B. The way we use technology matters more than the technology itself.",
+          "C. Digital tools are inherently harmful.",
+          "D. Mindfulness is only applicable to non-digital activities."
+        ],
+        "correctIndex": 1,
+        "explanation": "引文‘The problem is not the tool, but the relationship we cultivate with it’强调问题不在于技术工具本身，而在于我们与它建立的关系。这暗示了使用方式比技术本身更重要。选项B正确。选项A和C与引文意思相反；选项D属于过度推断。"
+      }
+    ]
+  },
+  {
+    "examType": "KAOYAN",
+    "year": 2022,
+    "difficulty": 3,
+    "title": "The Diminishing Returns of Digital Connectivity",
+    "content": "The proliferation of digital technologies has ushered in an era of unprecedented connectivity, yet a growing body of evidence suggests that the marginal benefits of constant online engagement are diminishing, and in some respects, turning negative. This paradox is central to recent debates in behavioral economics and cognitive psychology. While early internet adoption fostered significant gains in information access and social capital, the saturation of digital platforms now correlates with rising rates of anxiety, attention fragmentation, and a degradation of deep cognitive processing. Researchers have identified a phenomenon known as 'digital inflation', wherein the sheer volume of stimuli devalues each individual interaction, leading to a cycle of compulsive checking that undermines well-being rather than enhancing it. Moreover, the algorithms that curate our online experiences are optimized for engagement, not for long-term human flourishing. They exploit inherent biases in human attention, rewarding sensationalism and polarization, thereby eroding the common ground necessary for democratic discourse. This is not to argue for a wholesale rejection of technology, but rather for a critical recalibration of our relationship with it. The challenge lies in harnessing the transformative power of digital tools while mitigating their corrosive effects on individual psyche and social cohesion. Policymakers and technologists alike are grappling with how to design systems that prioritize user welfare over mere metrics of usage. As societies become ever more enmeshed in digital ecosystems, the ability to navigate this landscape with intentionality and a critical perspective may well become a defining marker of the twenty-first-century intellect.",
+    "questions": [
+      {
+        "question": "According to the passage, what is the primary cause of the diminishing returns of digital connectivity?",
+        "options": [
+          "A. The saturation of digital platforms and the resulting devaluation of individual interactions.",
+          "B. The high cost of internet access and digital device ownership.",
+          "C. The lack of social capital available through online networks.",
+          "D. The deliberate rejection of technology by younger generations."
+        ],
+        "correctIndex": 0,
+        "explanation": "文章明确指出，数字平台饱和导致“数字通胀”，即信息量过大使每个互动价值降低，这是收益递减的主要原因。选项A正确对应文中的“digital inflation”和“sheer volume of stimuli devalues each individual interaction”。B选项“高昂的互联网和设备成本”未在文中提及；C选项与早期结论相反，文章提到早期互联网增强了社会资本；D选项“年轻一代故意抵制技术”与文章主张的“批判性调整而非全盘拒绝”不符。"
+      },
+      {
+        "question": "The term 'digital inflation' (Paragraph 1) is used to illustrate:",
+        "options": [
+          "A. the increasing financial cost of digital subscriptions.",
+          "B. the rising number of users on networking platforms.",
+          "C. the declining psychological value of each online interaction due to information overload.",
+          "D. the rapid growth of the digital economy compared to traditional sectors."
+        ],
+        "correctIndex": 2,
+        "explanation": "数字通胀是一个比喻，指海量刺激使每个单独互动的心理价值下降。文中直接解释“the sheer volume of stimuli devalues each individual interaction”。A项财务成本、B项用户数量、D项经济对比均偏离了文中对心理和认知影响的描述。"
+      },
+      {
+        "question": "What does the author suggest about the role of algorithms in the digital experience?",
+        "options": [
+          "A. They are designed to prioritize user well-being and long-term flourishing.",
+          "B. They amplify sensational and divisive content to maximize user engagement.",
+          "C. They are neutral and merely reflect users' stated preferences.",
+          "D. They help foster common ground for democratic conversation."
+        ],
+        "correctIndex": 1,
+        "explanation": "文中明确说明算法“optimized for engagement, not for long-term human flourishing”，并“rewarding sensationalism and polarization, thereby eroding the common ground”。B选项准确概括了这一点。A项与原文完全相反；C项“中立并反映用户偏好”忽略了算法操纵注意力的机制；D项与文中“侵蚀民主讨论共同基础”的表述相悖。"
+      },
+      {
+        "question": "What is the main purpose of the passage?",
+        "options": [
+          "A. To argue for a total withdrawal from digital technologies.",
+          "B. To advocate for a critical and intentional reorientation of our digital habits.",
+          "C. To celebrate the unprecedented connectivity brought by the internet.",
+          "D. To compare the benefits of early internet adoption with current drawbacks."
+        ],
+        "correctIndex": 1,
+        "explanation": "文章最后提出“不是全盘否定技术，而是批判性地调整我们与技术的关系”，并强调“以目的性和批判性视角驾驭数字环境”的重要性。B选项准确反映了这一核心论点。A项“完全退出”与“not to argue for a wholesale rejection”矛盾；C项“庆祝连接”是早期情况，非全文目的；D项“对比利弊”是论证手段，而非最终目的。"
+      }
+    ]
+  },
+  {
+    "examType": "KAOYAN",
+    "year": 2021,
+    "difficulty": 1,
+    "title": "The Changing Landscape of Work and Its Educational Implications",
+    "content": "The nature of work is undergoing a profound transformation. The rise of automation and artificial intelligence is replacing routine, repetitive tasks, leading to a decline in manufacturing jobs in many developed economies. Concurrently, the knowledge economy is expanding, demanding a workforce that is adaptable, creative, and capable of complex problem-solving. This shift has significant implications for higher education. No longer can universities simply serve as credentialing institutions; they must now equip students with lifelong learning skills and interdisciplinary knowledge. As routine tasks are automated, the premium on uniquely human skills—such as critical thinking, emotional intelligence, and collaboration—increases dramatically. However, the traditional university model, with its rigid departmental structures and four-year degree programs, is often slow to adapt. There is a growing mismatch between the skills graduates possess and those required by forward-thinking employers. This calls for a fundamental rethinking of pedagogy and curriculum design, emphasizing project-based learning and partnerships with industry. Without such reforms, the gap between educational output and labor market demands will likely widen, exacerbating social inequalities.",
+    "questions": [
+      {
+        "question": "According to the passage, what is the primary impact of automation and AI on the job market?",
+        "options": [
+          "A. It has led to an equal decline in all sectors of employment.",
+          "B. It primarily replaces work that is routine and repetitive.",
+          "C. It has completely eliminated manufacturing jobs worldwide.",
+          "D. It increases the need for credentials in higher education."
+        ],
+        "correctIndex": 1,
+        "explanation": "文章首句明确提到“The rise of automation and artificial intelligence is replacing routine, repetitive tasks”，即自动化和AI主要取代的是常规的、重复性的工作，因此B选项正确。A选项是过度推断，并非所有部门都同等下降；C选项过于绝对（完全消除）；D选项与文章观点相反，文章认为大学不能仅仅充当“credentialing institutions”。"
+      },
+      {
+        "question": "The author suggests that universities' current role as 'credentialing institutions' (Para. 1) is",
+        "options": [
+          "A. sufficient for modern labor market demands.",
+          "B. no longer sufficient and needs to be expanded.",
+          "C. the most important function of higher education.",
+          "D. the primary cause of social inequality."
+        ],
+        "correctIndex": 1,
+        "explanation": "原文指出“No longer can universities simply serve as credentialing institutions; they must now equip students with lifelong learning skills”，说明仅仅作为颁发文凭的机构已经不够，需要扩展功能，因此B选项正确。A（足够）与原文相反；C（最重要）文中未提及；D（主要原因）文章未直接归因。"
+      },
+      {
+        "question": "What is the 'growing mismatch' referred to in the passage?",
+        "options": [
+          "A. The incompatibility between college degrees and job titles.",
+          "B. The gap between the skills taught in universities and those needed by employers.",
+          "C. The difference in pay between manufacturing and knowledge jobs.",
+          "D. The conflict between university administrators and industry leaders."
+        ],
+        "correctIndex": 1,
+        "explanation": "文中“growing mismatch”前面一句是“the skills graduates possess and those required by forward-thinking employers”，即大学毕业生拥有的技能与雇主所需技能之间的差距，因此B选项正确。A选项谈的是学历与职位头衔的不匹配，文中并未提及；C选项（工资差异）和D选项（行政冲突）均不符合原意。"
+      },
+      {
+        "question": "The main purpose of the passage is to",
+        "options": [
+          "A. describe the historical development of work.",
+          "B. compare different educational systems.",
+          "C. argue for reforms in university education.",
+          "D. predict the future of the manufacturing sector."
+        ],
+        "correctIndex": 2,
+        "explanation": "文章核心是讨论工作性质变化对高等教育的影响，并指出大学需要改革，例如“This calls for a fundamental rethinking of pedagogy and curriculum design”，因此文章的主要目的是呼吁大学教育改革，C选项正确。A选项（描述工作历史）不是重点；B选项（比较教育体系）文中未涉及；D选项（预测制造业未来）只是背景信息的一部分，并非主旨。"
+      }
+    ]
+  },
+  {
+    "examType": "KAOYAN",
+    "year": 2021,
+    "difficulty": 2,
+    "title": "The Decline of Biodiversity: A Hidden Cost of Economic Growth",
+    "content": "The relentless pursuit of economic growth has long been considered a hallmark of modern civilization, yet its hidden costs are becoming increasingly apparent. Among the most alarming is the rapid decline in global biodiversity, a phenomenon that experts argue poses a fundamental threat to human well-being. Unlike visible forms of pollution, this loss often occurs silently, with species disappearing before their ecological roles are fully understood. Recent studies indicate that human activities, such as deforestation and intensive agriculture, are driving species extinction rates to levels thousands of times higher than the natural baseline. This trend is not merely an environmental issue; it has profound implications for ecosystem services that sustain global economies, including pollination, water purification, and disease regulation. While some policymakers advocate for technological fixes, such as genetic engineering to resurrect extinct species, critics contend that such measures address symptoms rather than root causes. They emphasize the need for a paradigm shift in economic thinking, moving away from a narrow focus on Gross Domestic Product (GDP) toward inclusive wealth measures that account for natural capital. The challenge lies in implementing these alternatives, as they require international cooperation and a re-evaluation of deeply ingrained societal values. As the planet edges closer to irreversible tipping points, the debate over biodiversity reflects a larger struggle between short-term economic interests and long-term sustainability.",
+    "questions": [
+      {
+        "question": "The author suggests that the loss of biodiversity is particularly concerning because it",
+        "options": [
+          "A. occurs silently and without immediate visible impacts",
+          "B. is driven primarily by technological advancements",
+          "C. has been exaggerated by environmental activists",
+          "D. can be easily reversed through genetic engineering"
+        ],
+        "correctIndex": 0,
+        "explanation": "文章第二句提到“this loss often occurs silently, with species disappearing before their ecological roles are fully understood”，说明生物多样性丧失是悄无声息且不易被察觉的，这使其尤为令人担忧。选项A正确。选项B错误，因为技术并非主要原因；选项C与原文作者立场相悖；选项D错误，因为基因工程只是部分人提出的解决方案，且作者暗示它治标不治本。"
+      },
+      {
+        "question": "The word “paradigm” (line 9) is closest in meaning to",
+        "options": [
+          "A. pattern",
+          "B. problem",
+          "C. policy",
+          "D. phenomenon"
+        ],
+        "correctIndex": 0,
+        "explanation": "“paradigm”在学术语境中通常指“范式”或“模式”，即一套思想或理论框架。文中提到“a paradigm shift in economic thinking”，即经济思维的范式转变。选项A“pattern”最符合这一含义。选项B“problem”是干扰项；选项C“policy”过于具体；选项D“phenomenon”指现象，不符合上下文。"
+      },
+      {
+        "question": "According to the passage, critics of technological fixes believe that such approaches",
+        "options": [
+          "A. fail to address the underlying causes of biodiversity loss",
+          "B. are too expensive for developing countries to implement",
+          "C. have been proven effective in previous conservation efforts",
+          "D. prioritize short-term gains over long-term solutions"
+        ],
+        "correctIndex": 0,
+        "explanation": "文中明确提到“critics contend that such measures address symptoms rather than root causes”，即批评者认为技术解决方案只处理了症状而非根本原因。选项A正确。选项B未提及成本问题；选项C与批评者的立场相反；选项D是干扰项，但原文未直接说技术方案本身优先考虑短期利益，而是批评者认为它们治标不治本。"
+      },
+      {
+        "question": "What can be inferred about the author’s attitude toward the current economic model?",
+        "options": [
+          "A. It is insufficient for addressing environmental crises.",
+          "B. It should be completely abandoned as quickly as possible.",
+          "C. It has successfully balanced growth and conservation.",
+          "D. It is irrelevant to the issue of biodiversity loss."
+        ],
+        "correctIndex": 0,
+        "explanation": "全文基调批判了单纯追求GDP增长的经济模式，并呼吁采用更全面的财富衡量标准（如自然资本）。作者强调需要“paradigm shift”并指出当前模式忽视长期可持续性。选项A正确。选项B过于极端，作者并未主张完全抛弃，而是呼吁转变；选项C与原文内容矛盾；选项D错误，作者明确认为当前经济模式与生物多样性丧失直接相关。"
+      }
+    ]
+  },
+  {
+    "examType": "KAOYAN",
+    "year": 2021,
+    "difficulty": 3,
+    "title": "The Neuroscience of Willpower: A Finite Resource?",
+    "content": "The concept of willpower as a depletable resource, akin to a muscle that fatigues with use, has gained considerable traction in popular psychology. This model, often termed 'ego depletion,' posits that exerting self-control in one domain temporarily reduces one's capacity for self-control in subsequent, unrelated tasks. The seminal studies by Baumeister and colleagues, where participants who resisted tempting cookies later gave up more quickly on frustrating puzzles, provided initial compelling evidence. However, the robustness of this phenomenon has come under intense scrutiny in recent years. A large-scale, multilab replication project, the Reproducibility Project, cast significant doubt on the effect size of ego depletion, and some subsequent attempts to replicate the original findings have failed entirely. This has led to a vigorous debate within psychology, with some researchers proposing alternative models. One prominent alternative suggests that willpower is not a fixed resource but rather a matter of mindset and motivation. According to this view, individuals who believe willpower is limited may show depletion-like effects, whereas those who see it as unlimited, or who are more intrinsically motivated, do not exhibit such a decline in performance. Neuroimaging studies have offered a more nuanced picture. Rather than a single 'willpower center' in the brain, self-control appears to involve a complex interplay between the prefrontal cortex, responsible for executive control, and subcortical regions, such as the amygdala, which process emotional impulses and rewards. The fatigue experienced after exerting self-control may not represent a literal depletion of a resource, but rather a shift in what the neuroscientist Michael Inzlicht calls the 'cost-benefit calculus': after a period of effortful control, the perceived effort of continuing outweighs the expected reward, leading to disengagement. This reframing moves the conversation away from a simplistic resource model and toward a more dynamic understanding of self-regulation as a process of balancing competing goals and motivational priorities in a constantly changing internal and external environment. Ultimately, the debate underscores the complexity of translating psychological constructs into neurobiological substrates and raises profound questions about human agency and the nature of effort.",
+    "questions": [
+      {
+        "question": "According to the first paragraph, what was the primary finding of the seminal studies by Baumeister and colleagues?",
+        "options": [
+          "A. Willpower is an unlimited resource that can be used indefinitely without consequence.",
+          "B. Exerting self-control in one task reduces performance in a subsequent, unrelated task involving self-control.",
+          "C. Resisting cookies has no effect on a person's ability to solve puzzles.",
+          "D. The concept of ego depletion has been completely discredited by modern research."
+        ],
+        "correctIndex": 1,
+        "explanation": "第一段明确指出，Baumeister及其同事的经典研究发现，在抵制诱人饼干的诱惑后，参与者在后续令人沮丧的拼图任务中更容易放弃。这说明自我控制（抵制饼干）消耗了意志力资源，导致后续需要同样意志力的任务（拼图）表现下降。选项B准确地概括了这一核心发现。选项A与原文'willpower as a depletable resource'相悖。选项C与实验发现相反。选项D错误，因为原文提到该概念受到了质疑，但并未完全被否定。"
+      },
+      {
+        "question": "The 'Reproducibility Project' is mentioned in the passage primarily to:",
+        "options": [
+          "A. provide definitive proof that ego depletion is a real and robust effect.",
+          "B. discredit the entire field of social psychology.",
+          "C. illustrate the scientific challenge to the initial findings of ego depletion.",
+          "D. suggest that the original studies by Baumeister had fabricated data."
+        ],
+        "correctIndex": 2,
+        "explanation": "第二段提到'Reproducibility Project'，其结论是'cast significant doubt on the effect size of ego depletion'，并且后续的复制实验失败。作者引用的目的是为了展示对最初'ego depletion'理论实证基础的质疑和挑战。选项C正确。选项A与事实相反。选项B过于宽泛和极端，文章并没有否定整个社会心理学领域。选项D明显错误，文章讨论的是复制失败，而非数据造假。"
+      },
+      {
+        "question": "What does the 'cost-benefit calculus' model proposed by Michael Inzlicht suggest about the feeling of mental fatigue after self-control?",
+        "options": [
+          "A. It is a sign that a person's willpower has been completely used up.",
+          "B. It represents a strategic shift in motivation where continued effort no longer seems worthwhile.",
+          "C. It is an illusion that can be easily overcome by thinking positively.",
+          "D. It directly correlates with the amount of glucose depleted in the prefrontal cortex."
+        ],
+        "correctIndex": 1,
+        "explanation": "根据第三段，Inzlicht的'cost-benefit calculus'模型认为，自我控制后的疲劳感并非资源的实际耗尽，而是一种对'成本-收益'的重新计算：继续努力付出的成本（感知到的努力）超过了预期回报（奖励），从而导致脱离任务。选项B准确地抓住了'strategic shift in motivation'和'effort...outweighs the expected reward'这一核心观点。选项A是错误的，因为它正是该模型所反对的'resource model'的观点。选项C过于简单化，文章并未将其描述为'illusion'。选项D提到了葡萄糖，但这在该段落中并未被提及是该模型的核心。"
+      },
+      {
+        "question": "Which of the following best captures the main idea of the passage?",
+        "options": [
+          "A. The neuroscience of willpower reveals that it is a simple, depletable muscle in the brain.",
+          "B. The model of willpower as a finite resource has been thoroughly debunked and replaced by a consensus on mindset theories.",
+          "C. The scientific understanding of willpower is evolving from a simple resource model to a more complex view involving motivation and brain network interactions.",
+          "D. The main debate in psychology is whether willpower is controlled by the prefrontal cortex or the amygdala."
+        ],
+        "correctIndex": 2,
+        "explanation": "文章的整体结构是：先介绍'ego depletion'（意志力为有限资源）的经典理论，再描述对其的实证挑战，最后提出更复杂的替代模型（如思维方式、成本-收益计算和前额叶皮层与杏仁核的相互作用）。这清晰地展现了理解上的演变：从简单的'resource model'到更动态、涉及动机和脑网络互动的复杂理解。选项C完美地概括了这一主线。选项A只是文章最初介绍的观点，并非最终结论。选项B过于绝对，文章没有说该模型被彻底推翻，而是说它受到了挑战并引发了更复杂的思考。选项D过于片面，仅是文章提及的神经科学方面的一个细节。"
+      }
+    ]
+  },
+  {
+    "examType": "KAOYAN",
+    "year": 2020,
+    "difficulty": 1,
+    "title": "The Rise of Digital Minimalism",
+    "content": "In recent years, a growing number of individuals have begun to question the pervasive influence of digital technology on their daily lives. This movement, often termed digital minimalism, advocates for a deliberate and intentional use of technology, rather than passive consumption. Proponents argue that constant connectivity, while offering convenience, often leads to diminished attention spans, increased anxiety, and a loss of genuine human connection. The philosophy does not call for a complete rejection of digital tools, but rather a thoughtful curation of one’s digital environment, prioritizing tools that serve core values and eliminating those that merely distract. For instance, instead of scrolling endlessly through social media feeds, one might choose to engage in deep work or face-to-face interactions. Critics, however, contend that such a lifestyle is a luxury afforded only to those with sufficient socioeconomic resources, as many low-income workers rely on digital platforms for their livelihood and social support. Despite these debates, the principles of digital minimalism have gained traction in academic and popular discourse, prompting researchers to explore its psychological and social implications. The challenge remains, however, in balancing the benefits of technology with the need for mindful engagement in an increasingly digitized world.",
+    "questions": [
+      {
+        "question": "What is the main idea of digital minimalism as described in the passage?",
+        "options": [
+          "A. Complete rejection of digital technology.",
+          "B. Strategic and purposeful use of digital tools.",
+          "C. Reducing screen time to improve health.",
+          "D. Encouraging more passive technology consumption."
+        ],
+        "correctIndex": 1,
+        "explanation": "文章明确指出数字极简主义倡导的是“deliberate and intentional use of technology”（有意且谨慎地使用技术），而非完全拒绝（A）或被动消费（D）。虽然减少屏幕时间可能是一个结果，但核心是“thoughtful curation”（精心策划），所以B正确。"
+      },
+      {
+        "question": "According to the passage, what is a potential downside of constant connectivity?",
+        "options": [
+          "A. It provides convenience and efficiency.",
+          "B. It can impair concentration and increase worry.",
+          "C. It promotes genuine human interaction.",
+          "D. It is only available to the wealthy."
+        ],
+        "correctIndex": 1,
+        "explanation": "文中提到“constant connectivity...often leads to diminished attention spans, increased anxiety”（持续连接常导致注意力下降、焦虑增加），这与B选项“impaired concentration and increased worry”一致。A是好处，C与原文“loss of genuine human connection”相反，D是批评者针对数字极简主义的论点，而非持续连接的缺点。"
+      },
+      {
+        "question": "What is a criticism of digital minimalism mentioned in the passage?",
+        "options": [
+          "A. It is not effective in reducing anxiety.",
+          "B. It ignores the benefits of social media.",
+          "C. It is impractical for people with limited resources.",
+          "D. It requires too much willpower."
+        ],
+        "correctIndex": 2,
+        "explanation": "原文提到批评者认为“such a lifestyle is a luxury afforded only to those with sufficient socioeconomic resources”（这种生活方式只有社会经济资源充足的人才能负担得起），即对资源有限的人不切实际。其他选项文中未提及。"
+      },
+      {
+        "question": "What does the author imply about the future of digital technology use?",
+        "options": [
+          "A. It will become more passive and widespread.",
+          "B. Digital minimalism will replace all other approaches.",
+          "C. There is a need to find a middle ground.",
+          "D. Critics will eventually accept digital minimalism."
+        ],
+        "correctIndex": 2,
+        "explanation": "文章最后一句“The challenge remains...balancing the benefits of technology with the need for mindful engagement”（挑战仍在于平衡技术的好处与专注参与的需要）暗示需要一种折中方案，即找到平衡点。A、D过于绝对，B与文章强调的平衡观点不符。"
+      }
+    ]
+  },
+  {
+    "examType": "KAOYAN",
+    "year": 2020,
+    "difficulty": 2,
+    "title": "The Paradox of Digital Memory",
+    "content": "In the digital age, the proliferation of recording devices and social media platforms has fundamentally altered the nature of human memory. While we celebrate the ability to capture every moment, a growing body of research suggests that our reliance on digital storage may be eroding our capacity for organic recollection. This phenomenon, known as the \"Google effect,\" describes our tendency to forget information that we know is readily available online. However, the implications extend far beyond simple forgetfulness.\n\nPsychologists have identified a more insidious consequence: the outsourcing of memory to digital devices diminishes our ability to form deep, associative connections between ideas. When we photograph an event rather than experiencing it fully, our brains encode only a superficial record. The act of remembering becomes passive, a mere retrieval of stored data rather than an active reconstruction of past experiences. This shift, some argue, threatens the very fabric of personal identity, which has long been understood as a narrative woven from memory.\n\nYet, not all digital memory is detrimental. The ability to archive vast amounts of information allows for unprecedented access to historical data, democratizing knowledge in ways previously unimaginable. The challenge, then, is not to reject digital tools but to cultivate a balanced approach. We must learn to leverage technology without surrendering the cognitive processes that make us human. The digital memory paradox thus lies in its dual nature: it offers both liberation from the fallibility of the human mind and a potential erosion of its creative, connective power.",
+    "questions": [
+      {
+        "question": "According to the passage, the 'Google effect' primarily refers to:",
+        "options": [
+          "A. The tendency to forget easily accessible online information",
+          "B. The enhanced ability to recall digital data",
+          "C. The replacement of human memory by search engines",
+          "D. The difficulty in searching for information online"
+        ],
+        "correctIndex": 0,
+        "explanation": "文章第二句明确提到“the 'Google effect,' describes our tendency to forget information that we know is readily available online”，因此谷歌效应指的是我们倾向于忘记在网上容易获得的信息，选项A正确。B项“增强的数字数据回忆能力”与原文矛盾；C项“搜索引擎取代人类记忆”表述过于绝对；D项“网上搜索信息的困难”未提及。"
+      },
+      {
+        "question": "The word 'insidious' (Line 4, Paragraph 2) most likely means:",
+        "options": [
+          "A. Gradual and harmful",
+          "B. Immediately dangerous",
+          "C. Clearly visible",
+          "D. Beneficial in the long term"
+        ],
+        "correctIndex": 0,
+        "explanation": "Inidious意为“潜伏的、暗中为害的”，结合上下文，心理学家发现了一个“更加阴险的后果”，即数字记忆削弱深层联想能力，这是一个逐渐累积的有害过程。A项“逐渐有害的”最接近原意。B项“立即危险的”不符合gradual的语境；C项“清晰可见的”与insidious的隐蔽性矛盾；D项“长期有益的”与文章批判性基调相反。"
+      },
+      {
+        "question": "The author's attitude toward digital memory is best described as:",
+        "options": [
+          "A. Balanced and nuanced",
+          "B. Strongly critical",
+          "C. Enthusiastic endorsement",
+          "D. Indifferent neutrality"
+        ],
+        "correctIndex": 0,
+        "explanation": "文章最后一段提出了数字记忆的“两面性”（dual nature），既肯定其民主化知识的优势，又指出可能侵蚀人类创造力和关联能力的风险，并呼吁采取平衡态度。因此作者态度是平衡且细致的（balanced and nuanced）。B项“强烈批评”和C项“热情支持”均片面；D项“漠不关心”与作者积极分析的立场不符。"
+      },
+      {
+        "question": "What is the primary thesis of the passage?",
+        "options": [
+          "A. Digital tools inevitably destroy human memory",
+          "B. A balanced approach to digital memory is necessary",
+          "C. The Google effect has only positive implications",
+          "D. Photography enhances memory retention"
+        ],
+        "correctIndex": 1,
+        "explanation": "文章最后一段明确指出“The challenge, then, is not to reject digital tools but to cultivate a balanced approach”，并在结尾点明数字记忆悖论在于其双重性。因此核心论点是需要采取平衡方法。A项“数字工具必然毁灭人类记忆”过于绝对；C项“谷歌效应只有积极影响”与文章负面分析矛盾；D项“摄影增强记忆”与原文“photograph an event...encodes only a superficial record”相反。"
+      }
+    ]
+  },
+  {
+    "examType": "KAOYAN",
+    "year": 2020,
+    "difficulty": 3,
+    "title": "The Limits of Algorithmic Fairness",
+    "content": "The deployment of algorithmic decision-making in domains ranging from hiring to criminal justice has prompted widespread debate about fairness. Critics argue that these systems often perpetuate existing biases, while proponents contend that they can be more objective than human judgment. However, a deeper examination reveals a more fundamental issue: the very concept of fairness is inherently contested and cannot be reduced to a single mathematical formula.\n\nRecent research in computer science and philosophy suggests that different notions of fairness are often mutually incompatible. For instance, achieving demographic parity—ensuring equal representation across groups—may conflict with equal opportunity, which requires that individuals with similar qualifications be treated similarly regardless of group membership. This trade-off is not merely a technical problem but reflects deeper normative disagreements about what justice requires.\n\nMoreover, attempts to encode fairness into algorithms through formal definitions often neglect the broader social context in which these systems operate. Fairness is not a static property that can be engineered into a system but an ongoing process of negotiation and contestation. The search for a single, universally applicable measure of fairness may therefore be misguided, as it assumes a consensus that does not exist in pluralistic societies.\n\nFinally, the focus on algorithmic fairness risks diverting attention from more structural issues, such as the distribution of power and resources that shape the very data used to train these systems. As philosopher Danah Boyd has observed, “The problem is not just that the algorithms are biased; it’s that the world is biased.” Unless we address these underlying inequalities, even the most sophisticated fairness adjustments will remain superficial.\n\nThus, rather than seeking a purely technical fix, we must recognize fairness as an inherently political and ethical challenge. This requires not only interdisciplinary collaboration but also a willingness to engage with the messy realities of power, history, and social context.",
+    "questions": [
+      {
+        "question": "According to the passage, what is the fundamental issue with algorithmic fairness?",
+        "options": [
+          "A. Algorithms are inherently biased and cannot be made fair.",
+          "B. The concept of fairness is too complex to be captured by a single formula.",
+          "C. Computer scientists lack the mathematical tools to define fairness.",
+          "D. Fairness is always opposed to efficiency in algorithmic systems."
+        ],
+        "correctIndex": 1,
+        "explanation": "答案B正确。文章第一段明确指出“the very concept of fairness is inherently contested and cannot be reduced to a single mathematical formula”，即公平概念本身存在争议，不能简化为单一数学公式。选项A过于绝对；选项C与文中提到的研究进展不符；选项D文中未涉及公平与效率的对立关系。"
+      },
+      {
+        "question": "The example of demographic parity and equal opportunity is used to illustrate that:",
+        "options": [
+          "A. Different fairness definitions can lead to conflicting outcomes.",
+          "B. Demographic parity is more important than equal opportunity.",
+          "C. Both definitions are technically achievable with current algorithms.",
+          "D. Equal opportunity is the best standard for algorithmic fairness."
+        ],
+        "correctIndex": 0,
+        "explanation": "答案A正确。第二段指出不同公平概念之间往往不相容，并以人口均等与机会均等为例说明两者可能冲突。选项B和D都错误地预设了哪种定义更优，而文中未作此比较；选项C与文中的“mutually incompatible”矛盾。"
+      },
+      {
+        "question": "What does the passage suggest about the search for a universal measure of fairness?",
+        "options": [
+          "A. It is necessary for the development of ethical algorithms.",
+          "B. It is misguided because it ignores pluralistic societal values.",
+          "C. It is achievable through interdisciplinary collaboration.",
+          "D. It is the primary goal of current research in algorithmic fairness."
+        ],
+        "correctIndex": 1,
+        "explanation": "答案B正确。第三段末句指出“The search for a single, universally applicable measure of fairness may therefore be misguided, as it assumes a consensus that does not exist in pluralistic societies.” 选项A与文意相反；选项C中“achievable”与原文“misguided”矛盾；选项D不符合文章批判性立场。"
+      },
+      {
+        "question": "Danah Boyd's observation implies that:",
+        "options": [
+          "A. Algorithmic bias is a minor issue compared to societal bias.",
+          "B. Fixing algorithmic fairness will automatically fix societal problems.",
+          "C. The focus on algorithms distracts from deeper social inequalities.",
+          "D. Bias in algorithms is independent of bias in the real world."
+        ],
+        "correctIndex": 2,
+        "explanation": "答案C正确。第四段引用Boyd的话是为了支持“the focus on algorithmic fairness risks diverting attention from more structural issues”的观点，即对算法公平的关注可能分散对更深层社会不平等问题的注意力。选项A错在“minor issue”，文中没有比较两者的重要性；选项B与文意相反，文章强调算法调整无法自动解决社会问题；选项D与Boyd的话“the world is biased”矛盾，说明算法偏见源于世界偏见。"
+      }
+    ]
+  },
+  {
+    "examType": "KAOYAN",
+    "year": 2019,
+    "difficulty": 1,
+    "title": "The Evolution of Language in the Digital Age",
+    "content": "The advent of the internet and digital communication has irrevocably transformed the landscape of human language. Once confined to formal structures and rigid grammatical rules, written language now thrives in an environment of instant messaging, social media updates, and emojis. This shift is not merely a superficial change in vocabulary or spelling; it reflects a fundamental evolution in how we construct meaning and establish social bonds. Linguists argue that while digital abbreviations and shorthand, such as 'LOL' or 'BRB,' were initially perceived as signs of linguistic decay, they may in fact represent a creative adaptation to the constraints of mobile typing and the need for speed. Furthermore, the use of emojis provides additional layers of emotional nuance and intent that are often absent in plain text, functioning as a modern substitute for tone of voice and facial expression. However, this flexibility comes at a cost. The blurring of lines between formal and informal registers can lead to misunderstandings in professional contexts, where traditional conventions still hold sway. The digital lexicon is also highly fluid, with terms entering and exiting common usage with alarming rapidity, making effective communication across generations a complex challenge. Therefore, rather than being a harbinger of linguistic apocalypse, the digital transformation of language is a testament to its inherent adaptability. It serves as a living record of cultural and technological change, forcing us to reconsider what we deem 'proper' language and how we accommodate new modes of expression within existing frameworks.",
+    "questions": [
+      {
+        "question": "According to the passage, what is the primary characteristic of language in the digital age?",
+        "options": [
+          "A. It has become more rigid and rule-bound.",
+          "B. It has only changed in vocabulary but not in structure.",
+          "C. It has evolved to be more flexible and emotionally expressive.",
+          "D. It has led to a complete breakdown in communication."
+        ],
+        "correctIndex": 2,
+        "explanation": "文章明确指出数字时代的语言‘reflects a fundamental evolution in how we construct meaning’并且‘the use of emojis provides additional layers of emotional nuance’。选项C正确概括了这一特征。选项A与原文‘once confined to formal structures’相反；B项错误，因为文章提到结构上也发生了演化；D项过于绝对，文章虽提及挑战，但并未说沟通完全崩溃。"
+      },
+      {
+        "question": "What is the author's attitude towards the digital transformation of language?",
+        "options": [
+          "A. Strongly critical",
+          "B. Skeptical",
+          "C. Neutral but slightly concerned",
+          "D. Approving and optimistic"
+        ],
+        "correctIndex": 2,
+        "explanation": "作者在文中既提到了数字语言的正面价值，如‘creative adaptation’和‘livier record’，也指出了其负面影响，如‘misunderstandings’和‘complex challenge’。这种平衡的态度展现了一种中立但有轻微担忧的立场。选项D‘approving and optimistic’忽视了文中对负面影响的讨论；A和B过于极端。"
+      },
+      {
+        "question": "The word 'harbinger' (Line 11) most probably means:",
+        "options": [
+          "A. result",
+          "B. opponent",
+          "C. forerunner",
+          "D. victim"
+        ],
+        "correctIndex": 2,
+        "explanation": "根据上下文，‘rather than being a harbinger of linguistic apocalypse’（并非语言末日的____），后面引导的是正面观点。‘harbinger’意为‘先驱；预兆’，与‘forerunner’同义。因此C正确。A项‘result’（结果）、B项‘opponent’（反对者）、D项‘victim’（受害者）均不符合语境。"
+      },
+      {
+        "question": "Which of the following best reflects the main idea of the passage?",
+        "options": [
+          "A. Emojis have replaced traditional grammar in digital communication.",
+          "B. The digital revolution is destroying the integrity of language.",
+          "C. Language change in the digital era is a natural and adaptive process.",
+          "D. Young people are primarily responsible for ruining language standards."
+        ],
+        "correctIndex": 2,
+        "explanation": "文章主旨是数字时代的语言变化是自然且具有适应性的过程。第一段提到‘not merely a superficial change... reflects a fundamental evolution’，最后一句总结‘the digital transformation of language is a testament to its inherent adaptability’。C项准确概括了这一核心观点。A项过度绝对，emojis并未取代语法；B项与作者立场相反；D项文章未将责任归于某一群体。"
+      }
+    ]
+  },
+  {
+    "examType": "KAOYAN",
+    "year": 2019,
+    "difficulty": 2,
+    "title": "The Paradox of Climate Adaptation",
+    "content": "As the effects of climate change intensify, governments and international bodies are increasingly focusing on adaptation strategies rather than solely on mitigation. This shift is not merely pragmatic but also reflects a deeper acknowledgment that some level of climate disruption is now unavoidable. However, a growing body of research suggests that adaptation efforts may inadvertently exacerbate the very vulnerabilities they aim to reduce. For instance, the construction of sea walls to protect coastal communities can encourage further development in flood-prone areas, thereby increasing long-term exposure to risk. This phenomenon, known as the 'adaptation paradox,' underscores the complexity of planning for an uncertain future.\n\nEconomic analyses often assume rational decision-making, but in practice, adaptation is frequently driven by short-term political cycles and vested interests. A study of agricultural adaptation in sub-Saharan Africa found that farmers who adopted drought-resistant crops also tended to expand their cultivated land, offsetting the intended water savings. Similarly, urban cooling initiatives, such as green roofs and reflective pavements, can reduce local temperatures but may also lower the albedo effect on a broader scale, potentially altering regional weather patterns.\n\nThe challenge, then, is to design adaptive measures that do not create perverse incentives. This requires integrating adaptation with broader sustainability goals, such as reducing greenhouse gas emissions and preserving biodiversity. Some scholars propose a 'transformative adaptation' framework that goes beyond incremental adjustments to fundamentally alter the social-ecological systems that produce vulnerability. Yet, such transformations are politically contentious and resource-intensive, making them difficult to implement on a large scale.\n\nIn essence, the adaptation paradox highlights a critical tension: we must adapt to a changing climate, but our adaptations risk locking us into maladaptive pathways. The key lies not in abandoning adaptation but in rethinking it as part of a holistic strategy that accounts for feedback loops, equity, and long-term resilience.",
+    "questions": [
+      {
+        "question": "According to the passage, the 'adaptation paradox' refers to the situation where ________.",
+        "options": [
+          "A. adaptation efforts might worsen the problems they intend to solve",
+          "B. governments prefer adaptation over mitigation strategies",
+          "C. adaptation is more cost-effective than mitigation in the long run",
+          "D. climate change is now considered unavoidable by most scientists"
+        ],
+        "correctIndex": 0,
+        "explanation": "文章第二句提到‘适应努力可能无意中加剧它们旨在减少的脆弱性’，并以海堤建设为例说明这一点。选项A准确概括了这一悖论。B项是文章提及的事实而非悖论；C项未在文中讨论；D项虽然被提及但并非‘适应悖论’的核心含义。"
+      },
+      {
+        "question": "The example of farmers in sub-Saharan Africa is used to illustrate that ________.",
+        "options": [
+          "A. economic analyses often fail to predict real-world behavior",
+          "B. drought-resistant crops are not effective in reducing water use",
+          "C. adaptation measures can have unintended counterproductive effects",
+          "D. agricultural expansion is a major cause of water shortage"
+        ],
+        "correctIndex": 2,
+        "explanation": "该例子中，农民采用抗旱作物后却扩大耕地面积，抵消了节水效果，这直接展示了适应措施的意外反效果。选项C正确。A项是文章对经济分析的总体评价，但例子主要说明具体现象；B项过于绝对；D项偏离了例子的主旨。"
+      },
+      {
+        "question": "The author's attitude toward 'transformative adaptation' is one of ________.",
+        "options": [
+          "A. strong endorsement",
+          "B. cautious approval",
+          "C. skeptical criticism",
+          "D. complete rejection"
+        ],
+        "correctIndex": 1,
+        "explanation": "作者提出‘变革性适应’框架，称其‘政治上具有争议且资源密集，难以大规模实施’，这表明作者对其持谨慎认可态度——承认其潜力但指出现实困难。选项B最贴切。A项过于积极；C项和D项与文中‘some scholars propose’的客观描述不符。"
+      },
+      {
+        "question": "What is the main idea of the passage?",
+        "options": [
+          "A. Climate adaptation is more important than mitigation in addressing climate change.",
+          "B. Adaptation strategies need to be carefully designed to avoid creating new problems.",
+          "C. The adaptation paradox makes it impossible to effectively respond to climate change.",
+          "D. Economic factors often hinder the successful implementation of adaptation measures."
+        ],
+        "correctIndex": 1,
+        "explanation": "全文围绕‘适应悖论’展开，指出适应措施可能产生意外负面后果，最后强调需要‘重新思考适应作为整体策略的一部分’。因此核心思想是适应策略需要谨慎设计以避免新问题。选项B正确。A项文章未比较适应与减排的重要性；C项‘不可能’过于绝对；D项只是其中一个论据而非主旨。"
+      }
+    ]
+  },
+  {
+    "examType": "KAOYAN",
+    "year": 2019,
+    "difficulty": 3,
+    "title": "The Paradox of Technological Progress and Human Agency",
+    "content": "The narrative of technological progress has long been intertwined with the promise of human emancipation. From the Industrial Revolution to the digital age, each wave of innovation has ostensibly granted us greater control over our environment and our lives. Yet, a closer examination reveals a profound paradox: as our tools become more sophisticated, our sense of agency may paradoxically diminish. This phenomenon is not merely a matter of philosophical speculation but is increasingly supported by empirical research in cognitive science and behavioral economics. The very algorithms designed to optimize our decisions—from what news we consume to which routes we drive—can subtly erode our capacity for genuine choice, lulling us into a state of passive reliance. We become, in effect, operators of systems we no longer fully comprehend, surrendering judgment to code. This shift is particularly acute in the realm of information, where curated feeds and personalized recommendations create echo chambers that limit exposure to dissonant viewpoints. While convenience and efficiency are undeniable benefits, the cost may be a gradual atrophy of critical thinking and the intuitive decision-making skills that once defined human expertise. The danger is not that machines will become like us, but that we will become increasingly like the machines we have built—predictable, optimizing, and devoid of the serendipitous reasoning that has historically driven innovation and resilience. Thus, the central challenge of our era is not to accelerate innovation, but to cultivate a new form of literacy: one that allows us to harness technology's power without forfeiting our capacity for autonomous judgment.",
+    "questions": [
+      {
+        "question": "According to the passage, the paradox of technological progress primarily refers to the fact that",
+        "options": [
+          "A. technology creates more problems than it solves.",
+          "B. technology enhances efficiency but reduces our sense of control.",
+          "C. innovation always leads to unforeseen consequences.",
+          "D. machines are becoming more human-like in their reasoning."
+        ],
+        "correctIndex": 1,
+        "explanation": "文章第一段明确指出，技术进步承诺人类的解放和自主权，但实际上'as our tools become more sophisticated, our sense of agency may paradoxically diminish'（工具越复杂，我们的自主感反而减弱）。选项B'技术提高效率但减少控制感'准确地捕捉了这种悖论。选项A过于绝对，文章并未说问题多于解决方案；选项C虽然看似合理，但'不可预见的后果'并非悖论的核心，悖论在于自主权的减少与初衷相反；选项D与文章最后一句'危险不在于机器变得像我们，而在于我们变得像机器'相悖。"
+      },
+      {
+        "question": "The word 'atrophy' (Line 12) is closest in meaning to",
+        "options": [
+          "A. enhancement.",
+          "B. transformation.",
+          "C. weakening.",
+          "D. acceleration."
+        ],
+        "correctIndex": 2,
+        "explanation": "'Atrophy'原文语境是'the cost may be a gradual atrophy of critical thinking...'，结合上文'passive reliance'和'gradual'，以及全文主题——技术进步导致人类能力退化，可知'atrophy'意为'萎缩、衰退'。选项C'weakening'最接近。选项A'enhancement'（增强）是反义词；选项B'transformation'（转变）不准确，因为上下文强调的是能力的下降而非变化；选项D'acceleration'（加速）与语境不符。"
+      },
+      {
+        "question": "The author suggests that the greatest risk of modern technology is that",
+        "options": [
+          "A. machines will surpass human intelligence.",
+          "B. people will lose the ability to think independently.",
+          "C. algorithms will become biased and unfair.",
+          "D. technological progress will slow down."
+        ],
+        "correctIndex": 2,
+        "explanation": "注意题目问的是'greatest risk'，而不是一般风险。文章最后两句指出'central challenge...is to harness technology's power without forfeiting our capacity for autonomous judgment'，以及'danger is not that machines will become like us, but that we will become...predictable, optimizing, and devoid of...reasoning'。因此最大的风险是人类失去自主判断能力，即选项B'失去独立思考能力'。选项A虽常见但文章明确否定（'not that machines will become like us'）；选项C是算法偏见问题，文章提到回音室效应但未将其描述为最大风险；选项D与文章'accelerate innovation'的表述相反。"
+      },
+      {
+        "question": "The passage implies that to deal with the paradox, people should",
+        "options": [
+          "A. reject all forms of algorithmic assistance.",
+          "B. advocate for stricter regulation of technology.",
+          "C. develop a critical understanding of how technology works.",
+          "D. focus on accelerating innovation to solve new problems."
+        ],
+        "correctIndex": 2,
+        "explanation": "文章最后一句提出'cultivate a new form of literacy: one that allows us to harness technology's power without forfeiting...autonomous judgment'，即我们需要一种新的素养，能够理解和使用技术而不丧失自主判断。选项C'培养对技术工作原理的批判性理解'最符合这种'新素养'的含义。选项A'拒绝所有算法帮助'过于极端，文章并未否定技术的好处；选项B'加强监管'虽合理但文章未提及；选项D'加速创新'恰恰是文章质疑的方向（'central challenge is not to accelerate innovation'）。"
+      }
+    ]
+  },
+  {
+    "examType": "KAOYAN",
+    "year": 2018,
+    "difficulty": 1,
+    "title": "The Evolution of Workplace Collaboration",
+    "content": "The traditional image of the office worker, toiling away in a cubicle with minimal interaction, is becoming increasingly obsolete. Modern workplaces are shifting toward collaborative environments designed to foster innovation and idea-sharing. However, this transition has not been without its challenges, as research indicates that constant collaboration can lead to cognitive overload and reduced individual productivity. A study published in the Harvard Business Review found that while collaborative time has increased by over 50% in the past two decades, many employees report feeling overwhelmed by the sheer volume of meetings and group discussions. This paradox—where the promise of teamwork clashes with the reality of diminished focus—has prompted scholars to explore a more balanced approach. One emerging solution is the concept of \"structured flexibility,\" which allows teams to engage in collective brainstorming sessions while also preserving blocks of uninterrupted time for deep, individual work. Critics argue that such arrangements may undermine the spontaneity that makes collaboration valuable, yet proponents emphasize the need for intentional scheduling to prevent burnout. As companies navigate this delicate balance, they must recognize that effective collaboration is not about eliminating solitary work, but about optimizing the interplay between group synergy and personal concentration. This nuanced understanding is crucial for maximizing both employee well-being and organizational output.",
+    "questions": [
+      {
+        "question": "According to the passage, the main challenge of the shift toward collaborative workplaces is that",
+        "options": [
+          "A. it often reduces individual productivity due to cognitive overload",
+          "B. it eliminates all forms of solitary work entirely",
+          "C. it is opposed by most employees who prefer traditional offices",
+          "D. it requires expensive renovations to office spaces"
+        ],
+        "correctIndex": 0,
+        "explanation": "正确答案是A。文章明确指出，虽然协作时间增加了50%以上，但许多员工因大量会议和集体讨论而感到不堪重负，这导致了认知过载和个人生产力下降。B项“完全消除所有形式的单独工作”过于绝对，文章并未声称如此。C项“大多数员工反对”在文中没有依据，只是提到一些员工感到不堪重负。D项“需要昂贵的办公空间翻新”文中未提及。"
+      },
+      {
+        "question": "The concept of \"structured flexibility\" (paragraph 1) refers to",
+        "options": [
+          "A. allowing employees to choose between working from home or the office",
+          "B. combining collaborative sessions with dedicated time for individual work",
+          "C. eliminating all meetings to maximize deep work",
+          "D. implementing a fixed schedule for team interactions"
+        ],
+        "correctIndex": 1,
+        "explanation": "正确答案是B。文章提到“structured flexibility”允许团队进行集体头脑风暴，同时保留不受打扰的时间进行深度个人工作。A项“在家或办公室工作之间选择”虽然也是一种灵活性，但并非文中定义的内容。C项“取消所有会议”与概念相悖，因为该概念包含集体讨论。D项“固定团队互动时间表”只强调了集体部分，忽略了个人工作时间的保留。"
+      },
+      {
+        "question": "What is the critics' main concern regarding \"structured flexibility\"?",
+        "options": [
+          "A. It may increase the risk of employee burnout",
+          "B. It might reduce the spontaneous benefits of collaboration",
+          "C. It is too difficult to implement in large organizations",
+          "D. It prioritizes individual work over team goals"
+        ],
+        "correctIndex": 1,
+        "explanation": "正确答案是B。批评者认为，这种安排可能会削弱协作中的自发性，而自发性正是协作价值的一部分。A项“增加员工倦怠风险”与批评者观点相反，实际上“structured flexibility”旨在防止倦怠。C项“难以在大型组织实施”文中未提及。D项“优先考虑个人工作而非团队目标”不准确，该概念旨在平衡两者。"
+      },
+      {
+        "question": "The author's attitude toward the future of workplace collaboration can best be described as",
+        "options": [
+          "A. pessimistic and dismissive",
+          "B. cautiously optimistic",
+          "C. highly enthusiastic",
+          "D. indifferent and neutral"
+        ],
+        "correctIndex": 1,
+        "explanation": "正确答案是B。作者承认协作的挑战（如认知过载），也提到了解决方案（如结构化灵活性）及其争议，最后强调需要“优化小组协同和个人专注之间的相互作用”，这表明作者既看到了问题也看到了解决的可能性，态度是谨慎乐观的。A项“悲观和轻视”与文中讨论解决方案不符。C项“高度热情”过度积极，忽略了问题。D项“冷漠中立”与作者提出见解不符。"
+      }
+    ]
+  },
+  {
+    "examType": "KAOYAN",
+    "year": 2018,
+    "difficulty": 2,
+    "title": "The Paradox of Digital Privacy: Convenience vs. Vulnerability",
+    "content": "In an era where digital platforms have become integral to daily life, the trade-off between convenience and privacy has emerged as a central paradox. On one hand, consumers willingly exchange personal data for free services, personalized recommendations, and seamless connectivity. On the other hand, this data exchange often occurs within opaque ecosystems where users lack clear understanding of how their information is collected, stored, and monetized. Recent high-profile data breaches and revelations about unauthorized data sharing have intensified public scrutiny, prompting governments worldwide to enact stricter regulations such as the European Union's General Data Protection Regulation (GDPR). However, the effectiveness of such legislation remains debated. Critics argue that compliance burdens disproportionately affect small businesses and that the law’s complexity leaves loopholes for tech giants. Meanwhile, a growing body of psychological research suggests that individuals systematically underestimate the risks of data exposure due to cognitive biases like the “optimism bias” and “hyperbolic discounting,” which lead them to prioritize immediate gratification over potential future harm. This creates a regulatory and ethical dilemma: how can policymakers protect consumers without stifling innovation or infringing on the very autonomy that digital tools are designed to enhance? As society grapples with this question, the need for digital literacy education becomes increasingly urgent. Without a more informed public, even the most well-intentioned regulations may fail to bridge the gap between perceived and actual privacy risks.",
+    "questions": [
+      {
+        "question": "According to the passage, the main paradox of digital privacy lies in the fact that ______.",
+        "options": [
+          "A. consumers prioritize convenience over privacy but later regret it",
+          "B. stricter regulations have failed to address data misuse effectively",
+          "C. the benefits of data exchange are often accompanied by hidden risks",
+          "D. cognitive biases lead people to make irrational decisions about privacy"
+        ],
+        "correctIndex": 2,
+        "explanation": "本文开篇明确指出‘the trade-off between convenience and privacy has emerged as a central paradox’。这种两难困境的核心在于，数据交换在带来便利（free services, personalized recommendations）的同时，也伴随着隐秘风险（opaque ecosystems, data breaches）。选项C‘数据交换的好处常常伴随着隐藏的风险’精准概括了这一矛盾。A选项虽然提及消费者行为，但忽略了‘paradox’的结构性特征；B选项将问题局限于法规无效性，偏离文章主旨；D选项仅涉及心理学层面的解释，是次要点而非核心矛盾。"
+      },
+      {
+        "question": "The author mentions the GDPR primarily to illustrate that ______.",
+        "options": [
+          "A. legislative efforts to protect privacy are unavoidable",
+          "B. such regulations face significant challenges in implementation",
+          "C. tech companies are the main beneficiaries of data protection laws",
+          "D. small businesses are disproportionately harmed by new regulations"
+        ],
+        "correctIndex": 1,
+        "explanation": "文中在提到GDPR后，立即用‘However’转折，指出其有效性存疑（‘remains debated’），并列举两项缺陷：合规负担对中小企业影响不公、存在法律漏洞（‘loopholes for tech giants’）。这说明作者并非旨在证明法规的必然性（A选项），也不是强调大公司的受益（C选项）或小企业的受害（D选项），而是以GDPR为例证说明监管面临的现实挑战。B选项‘这类法规在执行中面临重大挑战’最贴合文意。"
+      },
+      {
+        "question": "The psychological concept of 'optimism bias' is cited in the passage to explain why ______.",
+        "options": [
+          "A. people tend to overestimate the benefits of data sharing",
+          "B. individuals rarely take adequate precautions against data risks",
+          "C. the gap between perceived and actual privacy risks persists",
+          "D. policymakers struggle to create effective digital literacy programs"
+        ],
+        "correctIndex": 2,
+        "explanation": "文中明确指出，乐观偏见（optimism bias）和双曲贴现（hyperbolic discounting）等认知偏差导致individuals systematically underestimate the risks (‘个体系统地低估风险’)。这直接造成了‘perceived and actual privacy risks’之间的差距。C选项‘感知与实际隐私风险之间的差距持续存在’准确对应了这一因果逻辑。A选项‘高估数据共享的好处’并非文中论点；B选项虽接近但未直接关联风险低估的具体偏差；D选项将问题转向政策制定，偏离原文心理学讨论的重点。"
+      },
+      {
+        "question": "What is the author's attitude towards the effectiveness of current digital privacy regulations?",
+        "options": [
+          "A. Optimistic about their long-term impact",
+          "B. Skeptical of their ability to close the awareness gap",
+          "C. Critical of their overemphasis on small businesses",
+          "D. Indifferent to the debate surrounding them"
+        ],
+        "correctIndex": 1,
+        "explanation": "作者在结尾处明确指出：如果没有更知情的大众，‘even the most well-intentioned regulations may fail to bridge the gap between perceived and actual privacy risks’。这说明作者对现行法规缩小认知鸿沟的能力持怀疑态度。B选项‘怀疑其弥合认知差距的能力’准确反映了这一立场。A选项‘乐观’与文中质疑的语气相反；C选项‘批评其过分关注中小企业’属于细节误读，文中只是提到合规负担影响小企业，并未批评这一做法；D选项‘漠不关心’与作者积极呼吁数字素养教育的态度明显不符。"
+      }
+    ]
+  },
+  {
+    "examType": "KAOYAN",
+    "year": 2018,
+    "difficulty": 3,
+    "title": "The Privacy Paradox in the Digital Age",
+    "content": "The rapid proliferation of digital technologies has engendered what scholars term the 'privacy paradox': individuals consistently express profound concerns about data security while simultaneously engaging in behaviors that undermine their own privacy. This cognitive dissonance, far from being a mere idiosyncrasy, reflects deeper structural forces embedded within the architecture of modern capitalism. Corporations have masterfully transformed privacy into a commodity, requiring users to surrender personal data in exchange for access to essential services—a transaction that appears voluntary yet is coercive in practice. The algorithmic harvest of user information generates enormous profits for tech giants, yet the externalities of this system—surveillance, manipulation, and social sorting—are borne disproportionately by vulnerable populations. Recent regulatory attempts, such as the General Data Protection Regulation (GDPR) in Europe, strive to rebalance this power dynamic by granting individuals greater control over their digital footprint. However, the effectiveness of such legislation is hampered by the sheer complexity of data flows and the international scope of technology firms, which often exploit jurisdictional gaps to circumvent compliance. Moreover, the very notion of 'informed consent' becomes problematic when privacy policies are deliberately obfuscated in legalese, rendering them unintelligible to the average user. As legal scholar Julie Cohen argues, privacy is not merely an individual right but a constitutive element of democratic society, essential for fostering autonomy, creativity, and dissent. Thus, addressing the privacy paradox requires not only stronger legal frameworks but also a fundamental rethinking of the economic incentives that drive data extraction.",
+    "questions": [
+      {
+        "question": "The 'privacy paradox' mentioned in the passage refers to the phenomenon that",
+        "options": [
+          "A. individuals' worry about privacy conflicts with their actual behavior",
+          "B. technology companies fail to protect user data effectively",
+          "C. legal regulations are insufficient to address privacy issues",
+          "D. consumers are unaware of the risks of data sharing"
+        ],
+        "correctIndex": 0,
+        "explanation": "文中明确提到'individuals consistently express profound concerns about data security while simultaneously engaging in behaviors that undermine their own privacy'，即人们担心隐私却又主动泄露隐私，这一矛盾正是隐私悖论的核心。选项B、C、D均未准确对应这一核心定义。"
+      },
+      {
+        "question": "The author suggests that the exchange of personal data for services is",
+        "options": [
+          "A. genuinely voluntary and fair",
+          "B. superficially voluntary but actually forced",
+          "C. strictly regulated by international law",
+          "D. beneficial mainly to vulnerable groups"
+        ],
+        "correctIndex": 1,
+        "explanation": "文中指出‘a transaction that appears voluntary yet is coercive in practice’，即表面自愿实则强制。选项A与原文相反；选项C与文中‘exploit jurisdictional gaps to circumvent compliance’矛盾；选项D与‘borne disproportionately by vulnerable populations’相反。"
+      },
+      {
+        "question": "According to the passage, the GDPR's effectiveness is limited mainly because",
+        "options": [
+          "A. users are unwilling to give consent",
+          "B. tech companies ignore legal requirements",
+          "C. data flows are complex and cross-border",
+          "D. legislators lack technical knowledge"
+        ],
+        "correctIndex": 2,
+        "explanation": "原文说‘the effectiveness of such legislation is hampered by the sheer complexity of data flows and the international scope of technology firms’，即数据流动的复杂性和跨国性削弱了法律效果。选项A、B、D在文中均未提及。"
+      },
+      {
+        "question": "What is the author's main argument in this passage?",
+        "options": [
+          "A. Privacy protection should be left to market forces.",
+          "B. The privacy paradox is an unsolvable dilemma.",
+          "C. Solving the privacy issue requires systemic changes.",
+          "D. Individuals should be more vigilant about data sharing."
+        ],
+        "correctIndex": 2,
+        "explanation": "文章结尾强调‘requires not only stronger legal frameworks but also a fundamental rethinking of the economic incentives’，即需要法律框架和经济激励的系统性变革。选项A与原文批判资本主义的方向相反；选项B‘unsolvable’过于悲观，文中提出了解决方向；选项D将责任归于个人，与作者强调结构性问题不符。"
+      }
+    ]
+  },
+  {
+    "examType": "KAOYAN",
+    "year": 2017,
+    "difficulty": 1,
+    "title": "The Enduring Value of Libraries in the Digital Age",
+    "content": "In an era dominated by the instant gratification of digital information, the relevance of traditional libraries has been increasingly questioned. Critics argue that with the vast repository of knowledge available online, the physical library has become an anachronism, a relic of a time before the internet revolutionized access to data. However, this perspective overlooks the multifaceted role that libraries continue to play in modern society, extending far beyond mere book repositories. They serve as vital community hubs, providing equitable access to information technology for those without reliable internet connections at home. Furthermore, librarians have evolved into skilled information navigators, capable of guiding patrons through the overwhelming maze of digital data, teaching critical evaluation skills that are essential for discerning credible sources from misinformation. The quiet, contemplative atmosphere of a library also offers a sanctuary for deep focus and intellectual engagement, a stark contrast to the fragmented attention fostered by the digital environment. Therefore, rather than being rendered obsolete, libraries are adapting and redefining their purpose. They are curating specialized digital collections, offering workshops on digital literacy, and hosting community dialogues that foster social cohesion. This evolution suggests that the library, in its transformed state, remains an indispensable institution for upholding the values of intellectual freedom, lifelong learning, and community connection in the 21st century.",
+    "questions": [
+      {
+        "question": "What is the primary argument presented in the passage?",
+        "options": [
+          "Libraries are becoming obsolete due to the internet.",
+          "Libraries are adapting and remain crucial in the digital age.",
+          "Libraries primarily serve as book repositories.",
+          "Digital access is more important than physical libraries."
+        ],
+        "correctIndex": 1,
+        "explanation": "文章的中心论点是，尽管数字信息唾手可得，图书馆正在重新定义其角色，并作为社区中心、信息导航员和深度思考的场所而保持其重要性。选项A与作者观点相反，选项C过于狭隘，选项D并非文章主旨。"
+      },
+      {
+        "question": "The word 'anachronism' in the first paragraph is closest in meaning to:",
+        "options": [
+          "A thing belonging to a time other than the one in which it exists.",
+          "A symbol of progress and modernity.",
+          "A highly efficient and useful tool.",
+          "A controversial and debated idea."
+        ],
+        "correctIndex": 0,
+        "explanation": "根据上下文，批评者认为实体图书馆是'网络彻底改变数据访问之前的时代的遗留物'，因此'anachronism'在此语境下意为'不合时代的事物'，即属于过去时代的东西。选项A准确描述了这一含义。"
+      },
+      {
+        "question": "According to the passage, how have librarians adapted to the digital age?",
+        "options": [
+          "They have become primarily focused on organizing physical books.",
+          "They have evolved into guides who help users navigate digital information.",
+          "They have eliminated all traditional library services.",
+          "They have replaced libraries with online platforms."
+        ],
+        "correctIndex": 1,
+        "explanation": "文章明确指出'librarians have evolved into skilled information navigators, capable of guiding patrons through the overwhelming maze of digital data'，说明图书馆员已经转变为数字信息的导航员。选项A与文章描述的转变不符，选项C和D过于极端。"
+      },
+      {
+        "question": "What is the author's attitude towards the future of libraries?",
+        "options": [
+          "Dismissive and skeptical.",
+          "Neutral and objective.",
+          "Optimistic and supportive.",
+          "Critical and analytical."
+        ],
+        "correctIndex": 2,
+        "explanation": "文章在结尾处提到'libraries are adapting and redefining their purpose'，并且认为它们'remains an indispensable institution'，表明作者对图书馆的未来持积极和肯定的态度。选项A和D与作者立场相悖，选项B虽然客观但未体现作者明确的支持态度。"
+      }
+    ]
+  },
+  {
+    "examType": "KAOYAN",
+    "year": 2017,
+    "difficulty": 2,
+    "title": "The Paradox of Digital Detox",
+    "content": "In an era where digital connectivity is nearly ubiquitous, a growing number of individuals are embracing the concept of a “digital detox”—a period during which they voluntarily abstain from using electronic devices such as smartphones, computers, and social media platforms. Proponents argue that such disconnection can alleviate stress, improve sleep, and foster deeper interpersonal relationships. However, recent research suggests that the benefits of digital detoxes may be more nuanced than initially presumed, and for some, the practice might even be counterproductive.\n\nA study published in the Journal of Consumer Psychology found that individuals who engaged in a week-long digital detox reported feeling more socially isolated and anxious compared to a control group that continued their normal usage. The researchers hypothesized that the sudden absence of digital communication disrupted established social routines, leaving participants struggling to fill the void. Furthermore, the study revealed that the perceived benefits of detox were largely influenced by the participants' pre-existing relationship with technology: those with a high degree of digital dependency experienced greater distress when disconnecting, while those with moderate usage reported more positive outcomes.\n\nThis paradox highlights the complexity of human-technology interaction. Rather than advocating for complete abstinence, some experts recommend a more balanced approach, such as setting specific boundaries—like device-free dinners or designated “offline hours”—that allow individuals to reap the benefits of disconnection without suffering from the adverse effects of total withdrawal. Ultimately, the efficacy of a digital detox may depend less on the act itself and more on the individual’s baseline dependency and the context in which it is implemented.",
+    "questions": [
+      {
+        "question": "According to the passage, what did the study in the Journal of Consumer Psychology reveal about digital detox?",
+        "options": [
+          "A. It consistently improves mental well-being and social connections.",
+          "B. Its outcomes vary depending on individuals' pre-existing technology habits.",
+          "C. It is universally ineffective and should be discouraged.",
+          "D. It primarily benefits those with low digital dependency."
+        ],
+        "correctIndex": 1,
+        "explanation": "第二段明确指出：参与者的感知益处很大程度上受到他们与技术的关系的影响——高依赖者经历更多痛苦，中等使用者报告更积极的结果。因此，效果因个人基础依赖程度而异。A选项过于绝对，与研究发现的负面结果矛盾；C选项错误，因为研究并未完全否定其价值；D选项不完整，研究中提到中等使用者的积极结果，但未强调'主要'受益的是低依赖者。"
+      },
+      {
+        "question": "The word 'counterproductive' (Paragraph 1) is closest in meaning to:",
+        "options": [
+          "A. ineffective and wasteful",
+          "B. producing unforeseen benefits",
+          "C. having the opposite effect to what is intended",
+          "D. mildly helpful in a limited way"
+        ],
+        "correctIndex": 2,
+        "explanation": "根据上下文，第一段提到数字戒断的好处可能比最初假设的复杂，并且'对于一些人来说，这种做法甚至是counterproductive'。结合第二段研究显示戒断导致焦虑和孤立的结果，可知该词意为'产生与预期相反的效果'。A选项'无效且浪费'不够准确；B和D都是正面含义，与文中负面结果不符。"
+      },
+      {
+        "question": "What is the main idea of the third paragraph?",
+        "options": [
+          "A. Digital detox is a dangerous and ill-advised practice.",
+          "B. A moderate approach to digital disconnection may be more effective.",
+          "C. Complete abstinence is the only reliable strategy.",
+          "D. The study findings are irrelevant to most people."
+        ],
+        "correctIndex": 1,
+        "explanation": "第三段提出：不是提倡完全戒断，而是建议平衡的方法，如设定特定界限（如无设备晚餐或设计'离线时间'），让人们在不遭受完全退出副作用的情况下获得益处。这与B选项'适度的数字断连方法可能更有效'一致。A和C与文中倡导的平衡相反；D错误，因为研究具有普遍相关性。"
+      },
+      {
+        "question": "What can be inferred about the author's attitude toward digital detox?",
+        "options": [
+          "A. Strongly supportive, considering it a necessary practice.",
+          "B. Deeply skeptical, dismissing it as a trendy fad.",
+          "C. Neutral but cautious, emphasizing the need for individualized strategies.",
+          "D. Enthusiastic, promoting strict adherence to detox schedules."
+        ],
+        "correctIndex": 2,
+        "explanation": "作者呈现了数字戒断的复杂性和矛盾性，既提到潜在压力（第二段研究），又承认可能的好处（第一段和第三段），最后强调效果取决于个体依赖程度和实施背景。这种平衡论述显示了谨慎中立的态度，C选项准确。A和D过于积极；B过于否定，与文中客观分析不符。"
+      }
+    ]
+  },
+  {
+    "examType": "KAOYAN",
+    "year": 2017,
+    "difficulty": 3,
+    "title": "The Ethical Imperative of Algorithmic Transparency",
+    "content": "The proliferation of artificial intelligence in decision-making processes across sectors from criminal justice to healthcare has amplified a long-simmering debate about algorithmic accountability. At the heart of this controversy lies a fundamental tension: the proprietary nature of many algorithms versus the public’s right to understand how consequential decisions affecting their lives are made. Critics argue that opaque “black box” systems, particularly those utilizing machine learning, can perpetuate and even exacerbate existing societal biases, creating a form of “automated inequality” that is difficult to challenge due to its technical complexity. Proponents of opacity, however, counter that full disclosure of algorithmic mechanisms would not only compromise trade secrets but also invite gaming of the system, thereby undermining the very predictive utility these technologies are designed to achieve. This dilemma has prompted a search for middle-ground solutions, such as “algorithmic impact assessments” and external auditing protocols, which aim to ensure fairness without mandating full public disclosure of source code. Yet, these measures are often criticized as insufficient, lacking the teeth to enforce genuine accountability. The challenge is inherently multidisciplinary, requiring not just technical fixes but also robust legal frameworks and ethical guidelines to navigate the murky waters between innovation and citizens’ rights. As society becomes increasingly reliant on automated judgments, the question is no longer whether algorithms should be regulated, but on what terms we can reconcile the efficiency they offer with the democratic principles of transparency and due process. The resolution of this tension will undoubtedly shape the trajectory of technological governance for decades to come.",
+    "questions": [
+      {
+        "question": "According to the passage, what is a primary concern regarding opaque algorithms?",
+        "options": [
+          "A. They are too expensive for many institutions to implement effectively.",
+          "B. They may reinforce unfair social biases and create a new form of inequality.",
+          "C. They are less accurate than human decision-making.",
+          "D. They cannot be audited by external experts under any circumstances."
+        ],
+        "correctIndex": 1,
+        "explanation": "文章明确指出，批评者认为不透明的“黑箱”系统，尤其是那些使用机器学习的系统，可以“延续甚至加剧现有的社会偏见”，制造一种“自动化不平等”。选项B准确地概括了这一核心担忧。选项A（成本问题）在文中未被提及。选项C（准确性低于人类决策）未作比较。选项D（完全无法审计）与后文提到的“外部审计协议”矛盾。"
+      },
+      {
+        "question": "What is the primary reason proponents give for keeping algorithms opaque?",
+        "options": [
+          "A. To protect national security.",
+          "B. To prevent the disclosure of trade secrets and avoid manipulation of the system.",
+          "C. To reduce the computational complexity of the algorithms.",
+          "D. To ensure that only qualified experts can use the algorithms."
+        ],
+        "correctIndex": 1,
+        "explanation": "文章中提到，支持不透明性的人认为，完全公开算法机制不仅会损害商业秘密，还会“引起对系统的钻空子”，从而破坏这些技术旨在实现的预测效用。选项B通过提及“商业机密”和“避免系统被操纵”准确地反映了这一论证。选项A（国家安全）文中未提。选项C（降低计算复杂度）与论点无关。选项D（限制使用者）原文无据。"
+      },
+      {
+        "question": "The phrase “middle-ground solutions” in the passage refers to approaches that aim to:",
+        "options": [
+          "A. Completely abandon the use of algorithms in sensitive decision-making.",
+          "B. Prioritize algorithmic efficiency over all other considerations.",
+          "C. Balance the public’s right to know with the practical concerns of algorithm developers.",
+          "D. Mandate full public disclosure of all algorithmic source code."
+        ],
+        "correctIndex": 2,
+        "explanation": "“中间解决方案”指的是诸如“算法影响评估”和外部审计协议等方法，这些方法旨在“确保公平性，同时不强制公开全部源代码”。这体现了在不完全透明的情况下促进问责的努力，是在公众知情权与开发者担忧（商业秘密和系统安全）之间寻求平衡。选项C准确地描述了这一平衡。选项A（完全放弃）与“解决”的目标背道而驰。选项B（只关注效率）忽略了文中提及的公平诉求。选项D（强制完全公开）正是这些方案试图避免的极端情况。"
+      },
+      {
+        "question": "What is the author’s main argument in this passage?",
+        "options": [
+          "A. Society must completely reject the use of artificial intelligence until ethical issues are resolved.",
+          "B. The debate over algorithmic transparency is primarily a technical problem that can be solved with better code.",
+          "C. The challenge of reconciling algorithmic efficiency with democratic principles requires a multi-faceted approach involving law and ethics.",
+          "D. Proprietary algorithms are always preferable because they prevent cheating and maintain competitive advantage."
+        ],
+        "correctIndex": 2,
+        "explanation": "文章结尾指出，这项挑战“本质上是多学科的”，不仅需要技术解决方案，还需要“健全的法律框架和道德准则”来协调创新与公民权利之间的关系。作者以此论证，解决透明性与效率之间的张力需要综合性的方法。选项C准确地概括了这一主旨。选项A（完全拒绝AI）是一种极端立场，文中并未主张。选项B（主要是技术问题）与作者强调的多学科性质矛盾。选项D（绝对支持专有算法）忽略了文中表达的对社会偏见的严重关切。"
+      }
+    ]
+  },
+  {
+    "examType": "KAOYAN",
+    "year": 2016,
+    "difficulty": 1,
+    "title": "The Evolution of Public Libraries",
+    "content": "Public libraries have long been considered vital institutions for community education and cultural preservation, but their role in the digital age has sparked considerable debate. While some argue that the rise of e-books and online resources diminishes the need for physical libraries, others contend that these institutions are more crucial than ever in bridging the digital divide. In fact, a recent study by the Pew Research Center suggests that library usage remains robust, with 67% of Americans reporting that they have visited a library or bookmobile in the past year. This enduring popularity can be attributed to the multifaceted services that libraries now offer, including job-search assistance, technology training, and access to high-speed internet. Furthermore, libraries have transformed into community hubs that foster literacy and lifelong learning, hosting everything from storybook hours for children to coding workshops for adults. The challenge, however, lies in balancing traditional functions with modern demands, as many libraries struggle to secure funding for both physical collections and digital infrastructure. As society continues to evolve, the library's mission of providing equitable access to information must adapt to meet the needs of a diverse and digitally connected populace. Ultimately, the institution's survival may depend not on whether it can compete with the internet, but on how effectively it can integrate digital resources without losing its identity as a public space for shared knowledge.",
+    "questions": [
+      {
+        "question": "What is the main idea of the passage?",
+        "options": [
+          "A. Public libraries are becoming obsolete due to digital resources.",
+          "B. Public libraries are adapting their services to remain relevant in the digital age.",
+          "C. The rise of e-books has eliminated the need for physical libraries.",
+          "D. Funding issues are the primary threat to public libraries."
+        ],
+        "correctIndex": 1,
+        "explanation": "文章主旨是公共图书馆在数字时代如何适应并保持其重要性。选项A（公共图书馆因数字资源而过时）与文中第二句提到的争论（一些人认为数字资源减少了实体图书馆的需求，但另一些人持相反观点）不符，且文章后文强调图书馆的使用率仍然很高。选项B正确，因为文中详细描述了图书馆新增的服务（如求职帮助、技术培训等）以及如何转型为社区中心。选项C（电子书消除了实体图书馆的需求）过于绝对，与文章事实相悖。选项D（资金问题是主要威胁）虽然文中提到资金挑战，但并非全文核心，主旨更侧重于图书馆的适应与转型。"
+      },
+      {
+        "question": "According to the passage, what evidence suggests that public libraries are still popular?",
+        "options": [
+          "A. The increase in digital lending of e-books.",
+          "B. The Pew Research Center's finding that 67% of Americans visited a library in the past year.",
+          "C. The number of libraries offering coding workshops.",
+          "D. The decline in the use of bookmobiles."
+        ],
+        "correctIndex": 1,
+        "explanation": "题目问的是支持公共图书馆仍然受欢迎的 evidence。文中第三句明确提到'皮尤研究中心的调查显示，67%的美国人过去一年曾到访图书馆或流动书车'，这直接证明了图书馆的使用率。选项A（电子书数字借阅增加）文中未提及。选项C（提供编程工作坊的图书馆数量）虽然体现服务创新，但未直接证明受欢迎程度。选项D（流动书车使用量下降）与文意相反。因此B为正确答案。"
+      },
+      {
+        "question": "The phrase \"bridge the digital divide\" in the passage most likely means:",
+        "options": [
+          "A. Reduce the gap between those with and without access to digital technology.",
+          "B. Provide internet access to all library users for free.",
+          "C. Eliminate the need for printed books.",
+          "D. Connect different digital platforms for seamless use."
+        ],
+        "correctIndex": 0,
+        "explanation": "本题考查短语理解。'bridge the digital divide'是固定表达，意为'缩小数字鸿沟'，即减少人们在数字技术获取和使用上的差距。文中提到图书馆提供高速互联网接入和技术培训等，正是为了帮助那些缺乏数字资源的人。选项A正确解释了这个概念。选项B（向所有用户免费提供网络）虽然相关但过于具体，未能体现'缩小差距'的完整含义。选项C（消除纸质书需求）完全错误。选项D（连接不同数字平台）与原文无关。"
+      },
+      {
+        "question": "What challenge do public libraries face according to the passage?",
+        "options": [
+          "A. Competition from bookstores and online retailers.",
+          "B. The difficulty of maintaining both physical collections and digital infrastructure with limited funds.",
+          "C. Declining interest in reading among younger generations.",
+          "D. The need to reduce operating hours due to budget cuts."
+        ],
+        "correctIndex": 1,
+        "explanation": "题目询问公共图书馆面临的挑战。文中明确提到'许多图书馆在争取资金以同时维持实体馆藏和数字基础设施方面举步维艰'（struggle to secure funding for both physical collections and digital infrastructure）。这对应选项B。选项A（来自书店和在线零售商的竞争）文中未提及。选项C（年轻一代阅读兴趣下降）文中故事时间、编程工作坊等活动表明年轻人参与度很高。选项D（因预算削减缩短开放时间）文章未涉及。因此B为正确答案。"
+      }
+    ]
+  },
+  {
+    "examType": "KAOYAN",
+    "year": 2016,
+    "difficulty": 3,
+    "title": "The Erosion of Trust in Science",
+    "content": "In an age where information is abundant and often contradictory, the erosion of public trust in scientific institutions has become a matter of widespread concern. Historically, science enjoyed a privileged status as a reliable arbiter of truth, commanding respect even when its findings challenged deeply held beliefs. However, recent decades have witnessed a troubling shift: a growing segment of the population views scientists with skepticism, dismissing their consensus on issues ranging from climate change to vaccine safety. This phenomenon is not merely a reflection of ignorance or misinformation; it stems from a complex interplay of ideological polarization, the democratization of expertise via the internet, and occasional lapses in scientific integrity. For instance, high-profile retractions of studies and financial conflicts of interest within research communities have provided fertile ground for those who would exploit such exceptions to cast doubt on the entire scientific enterprise.\n\nMoreover, the very mechanisms that once ensured science's credibility—peer review, replication, and gradual consensus-building—are now being scrutinized through a lens of distrust. Critics argue that these processes can be slow, vulnerable to groupthink, and sometimes resistant to innovative ideas that challenge established paradigms. Consequently, the public is left to navigate a landscape where the line between legitimate scientific debate and outright pseudoscience is often blurred. The consequences are tangible: reduced vaccination rates have led to the resurgence of preventable diseases, and policy decisions on crucial environmental issues remain mired in controversy. Restoring trust requires not only better communication of scientific methods and limitations but also a fundamental reassessment of how science engages with society, ensuring transparency and accountability without sacrificing the rigor that has made it such a powerful tool for human progress.",
+    "questions": [
+      {
+        "question": "What is the primary reason for the decline in public trust in science according to the passage?",
+        "options": [
+          "A. The inherent flaws in the scientific method and peer review.",
+          "B. A combination of ideological divisions, online democratization of expertise, and occasional misconduct.",
+          "C. The lack of effective communication between scientists and the public.",
+          "D. The rapid advancement of technology that makes scientific findings obsolete."
+        ],
+        "correctIndex": 1,
+        "explanation": "文章第二句明确提到“this phenomenon stems from a complex interplay of ideological polarization, the democratization of expertise via the internet, and occasional lapses in scientific integrity.”选项A过于片面，只提到科学方法缺陷；选项C和D虽然可能相关，但未在原文中作为主要原因提出。因此B项最全面地概括了原因。"
+      },
+      {
+        "question": "The word “arbiter” in line 2 is closest in meaning to:",
+        "options": [
+          "A. judge",
+          "B. supporter",
+          "C. creator",
+          "D. opponent"
+        ],
+        "correctIndex": 0,
+        "explanation": "arbiter意为“裁决者、仲裁者”，在句中指科学被视为真理的可靠裁决者。选项A“judge”符合此意；B“supporter”为支持者；C“creator”为创造者；D“opponent”为反对者，均不符合上下文。"
+      },
+      {
+        "question": "According to the passage, one negative consequence of declining trust in science is:",
+        "options": [
+          "A. Increased funding for alternative medicine.",
+          "B. The resurgence of preventable diseases due to lower vaccination rates.",
+          "C. Greater public participation in scientific research.",
+          "D. Faster policy decisions on environmental issues."
+        ],
+        "correctIndex": 1,
+        "explanation": "文章倒数第二句提到“reduced vaccination rates have led to the resurgence of preventable diseases”，即疫苗接种率下降导致可预防疾病卷土重来。选项A和C文中未提及；选项D与原文“policy decisions... remain mired in controversy”相悖。因此B正确。"
+      },
+      {
+        "question": "What does the author suggest as a solution to restore public trust in science?",
+        "options": [
+          "A. Abandoning peer review to make science more accessible.",
+          "B. Focusing solely on communicating results without discussing limitations.",
+          "C. Enhancing transparency and accountability while maintaining scientific rigor.",
+          "D. Ignoring public skepticism and continuing with traditional practices."
+        ],
+        "correctIndex": 2,
+        "explanation": "文章最后一句指出“Restoring trust requires... ensuring transparency and accountability without sacrificing the rigor”，即需要提高透明度和问责制，同时不牺牲严谨性。选项A和B与文意相反；选项D未提及且不合理。因此C正确。"
+      }
+    ]
+  },
+  {
+    "examType": "KAOYAN",
+    "year": 2016,
+    "difficulty": 2,
+    "title": "The Evolution of Privacy in the Digital Age",
+    "content": "The concept of privacy has undergone a profound transformation in the digital era, moving from a primarily spatial understanding to a data-centric one. Historically, privacy was often equated with physical seclusion—the right to be left alone within the confines of one’s home. However, the advent of the internet and ubiquitous data collection has fundamentally altered this paradigm. Today, privacy concerns are less about physical intrusion and more about the control and flow of personal information. This shift has precipitated a complex debate between the benefits of data-driven innovation and the imperative of individual autonomy. On one hand, corporations and governments argue that the aggregation and analysis of vast datasets fuel economic growth and enhance public services. On the other hand, civil liberties advocates warn that this very process erodes the boundaries of personal sovereignty, often without meaningful consent. The challenge lies in establishing a regulatory framework that can reconcile these competing interests. Some propose a model of “notice and consent,” but critics contend that this places an unrealistic burden on individuals to navigate intricate privacy policies. Alternatively, a more substantive approach might involve imposing strict limitations on data collection and use, akin to environmental regulations that restrict pollution. Such a shift would require not only legal reform but also a cultural reevaluation of what we consider a fair exchange for the conveniences of modern technology.",
+    "questions": [
+      {
+        "question": "According to the passage, how has the concept of privacy changed in the digital age?",
+        "options": [
+          "A. It has shifted from a spatial to a data-oriented focus.",
+          "B. It has become less important due to technological advancements.",
+          "C. It is now primarily concerned with physical intrusion.",
+          "D. It has remained largely unchanged but is now more regulated."
+        ],
+        "correctIndex": 0,
+        "explanation": "文章第一句明确指出，隐私的概念已从 primarily spatial understanding（主要空间理解）转变为 data-centric one（以数据为中心的理解），因此选项A正确。B选项与原文观点相悖，未提到隐私变得不重要；C选项仍强调物理侵入，与当前趋势相反；D选项与变化描述的原文不符。"
+      },
+      {
+        "question": "What is the main point of contention regarding privacy in the digital era as described in the passage?",
+        "options": [
+          "A. The conflict between profit-making and consumer protection.",
+          "B. The debate over the balance between data innovation and individual autonomy.",
+          "C. The disagreement over which companies should collect data.",
+          "D. The argument about the speed of technological change."
+        ],
+        "correctIndex": 1,
+        "explanation": "文章提到，讨论的焦点在于数据驱动创新（benefits of data-driven innovation）与个人自主权（individual autonomy）之间的平衡，因此B选项准确概括了这一核心争议。A选项中的“利润”只是部分内容，但未涵盖个人自主权；C和D选项太狭窄，未体现文章的核心冲突。"
+      },
+      {
+        "question": "What criticism is levelled against the 'notice and consent' model?",
+        "options": [
+          "A. It is too burdensome for individuals to comply with.",
+          "B. It gives too much power to corporations.",
+          "C. It does not provide enough legal protection.",
+          "D. It is too expensive for companies to implement."
+        ],
+        "correctIndex": 0,
+        "explanation": "原文提到，批评者认为“notice and consent”模式给个人带来了过重的负担（places an unrealistic burden on individuals），因为他们需要理解复杂的隐私政策，因此A选项正确。B、C、D选项在文中未作为对该模式的直接批评出现。"
+      },
+      {
+        "question": "What does the author suggest as a potential alternative approach to privacy regulation?",
+        "options": [
+          "A. Making privacy policies more user-friendly.",
+          "B. Limiting data collection and use in a manner similar to environmental laws.",
+          "C. Encouraging voluntary corporate self-regulation.",
+          "D. Increasing public awareness through education campaigns."
+        ],
+        "correctIndex": 1,
+        "explanation": "文章最后部分指出，更实质性的方法可能包括对数据收集和使用施加严格限制，类似于环境法规限制污染（strict limitations on data collection and use, akin to environmental regulations），因此B选项正确。A选项虽有一定相关性，但并非作者强调的替代方案；C和D选项在文中未被提及作为主要建议。"
+      }
+    ]
+  }
+]

@@ -1,0 +1,210 @@
+[
+  {
+    "examType": "KAOYAN",
+    "difficulty": 1,
+    "title": "The Importance of Reading",
+    "content": "Reading is one of the most fundamental skills in education. Research has shown that students who read regularly perform better academically across all subjects, not just language arts. Reading expands vocabulary, improves concentration, and develops critical thinking skills.\n\nIn the digital age, reading habits have changed dramatically. While people now consume more text than ever through social media and websites, deep reading of books and long-form articles has declined. This shift has raised concerns among educators, who argue that sustained reading is essential for developing deep comprehension and analytical abilities.\n\nDespite these concerns, technology also offers new opportunities for reading. E-books and online libraries make vast collections of texts accessible to anyone with an internet connection. The challenge is not access to reading materials, but rather developing the habit of focused, sustained reading in an age of constant digital distraction.",
+    "questions": [
+      {
+        "question": "According to the passage, what is a benefit of regular reading?",
+        "options": ["It only helps with language arts", "It improves academic performance across all subjects", "It replaces the need for formal education", "It is only useful for young children"],
+        "correctIndex": 1,
+        "explanation": "文章第一段明确指出：Research has shown that students who read regularly perform better academically across all subjects（研究表明经常阅读的学生在所有学科中都表现更好），所以答案是B。"
+      },
+      {
+        "question": "What concern do educators have about digital reading habits?",
+        "options": ["Reading is becoming too expensive", "People read too many books", "Sustained deep reading has declined", "Libraries are closing down"],
+        "correctIndex": 2,
+        "explanation": "第二段提到：educators argue that sustained reading is essential for developing deep comprehension（教育者认为持续阅读对培养深度理解能力至关重要），他们担心的正是深度阅读的减少，对应选项C。"
+      },
+      {
+        "question": "What does the author say about technology and reading?",
+        "options": ["Technology has completely destroyed reading habits", "Technology provides both challenges and opportunities for reading", "Technology should be banned in education", "Technology has no effect on reading"],
+        "correctIndex": 1,
+        "explanation": "最后一段说technology also offers new opportunities for reading，同时前面提到深度阅读减少的挑战，所以科技既带来挑战也带来机遇，选B。"
+      }
+    ]
+  },
+  {
+    "examType": "KAOYAN",
+    "difficulty": 2,
+    "title": "Climate Change and Global Action",
+    "content": "Climate change represents one of the greatest challenges facing humanity in the 21st century. The scientific consensus is clear: global temperatures are rising at an unprecedented rate, primarily due to human activities such as burning fossil fuels and deforestation. Since the Industrial Revolution, atmospheric carbon dioxide levels have increased by over 40%, leading to rising sea levels, extreme weather events, and ecosystem disruption.\n\nInternational efforts to address climate change have produced mixed results. The Paris Agreement of 2015 was a landmark achievement, with nearly 200 countries committing to limit global temperature rise to well below 2°C above pre-industrial levels. However, many nations have struggled to meet their emissions reduction targets, and some have withdrawn from the agreement altogether.\n\nOn a positive note, renewable energy technology has advanced rapidly. Solar and wind power have become increasingly cost-competitive with fossil fuels, and many countries are transitioning to cleaner energy sources. Individual actions, such as reducing energy consumption and choosing sustainable products, also play an important role.\n\nExperts argue that addressing climate change requires a combination of government policy, technological innovation, and behavioral change. No single solution will be sufficient; instead, a comprehensive, multi-faceted approach is necessary.",
+    "questions": [
+      {
+        "question": "What is the main cause of climate change mentioned in the passage?",
+        "options": ["Natural temperature cycles", "Human activities like burning fossil fuels", "Solar radiation changes", "Volcanic eruptions"],
+        "correctIndex": 1,
+        "explanation": "第一段明确说：primarily due to human activities such as burning fossil fuels and deforestation（主要由于人类活动，如燃烧化石燃料和森林砍伐），所以选B。"
+      },
+      {
+        "question": "What is the Paris Agreement's main goal?",
+        "options": ["To eliminate all carbon emissions immediately", "To limit global temperature rise to below 2°C", "To increase fossil fuel production", "To relocate populations from coastal areas"],
+        "correctIndex": 1,
+        "explanation": "第二段提到：committing to limit global temperature rise to well below 2°C（承诺将全球升温控制在2°C以下），对应选项B。"
+      },
+      {
+        "question": "What approach does the passage suggest for addressing climate change?",
+        "options": ["Relying solely on government policies", "Focusing only on technological solutions", "A comprehensive combination of multiple approaches", "Waiting for the problem to resolve naturally"],
+        "correctIndex": 2,
+        "explanation": "最后一段：a combination of government policy, technological innovation, and behavioral change... a comprehensive, multi-faceted approach is necessary，即需要多方综合应对，选C。"
+      }
+    ]
+  },
+  {
+    "examType": "KAOYAN",
+    "difficulty": 3,
+    "title": "The Philosophy of Education",
+    "content": "Education has long been a subject of philosophical debate, with competing visions of its fundamental purpose. On one side are those who view education primarily as a means of transmitting knowledge and preparing students for the workforce. This utilitarian perspective emphasizes measurable outcomes, standardized testing, and the acquisition of practical skills that can be directly applied in professional settings.\n\nOn the other side are those who argue that education should aim at the broader development of the individual. This humanistic tradition, rooted in the ideas of thinkers like John Dewey and Paulo Freire, sees education as a process of personal growth, critical consciousness, and democratic citizenship. According to this view, the goal is not merely to produce efficient workers, but to cultivate thoughtful, engaged, and autonomous human beings.\n\nThe tension between these two visions has profound implications for curriculum design, teaching methods, and educational policy. Should schools focus on STEM subjects because they lead to better employment prospects, or should they equally value the arts and humanities for their role in developing empathy, creativity, and ethical reasoning? The answer, many suggest, lies in finding a balance that honors both the practical and the humanistic dimensions of education.",
+    "questions": [
+      {
+        "question": "What is the 'utilitarian perspective' on education described in the passage?",
+        "options": ["Education should focus on personal growth and creativity", "Education should transmit knowledge and prepare students for jobs", "Education should be completely free and unstructured", "Education should only be about philosophy and arts"],
+        "correctIndex": 1,
+        "explanation": "第一段描述utilitarian perspective时提到：transmitting knowledge and preparing students for the workforce（传授知识和为职场做准备），选B。"
+      },
+      {
+        "question": "Who are mentioned as representatives of the humanistic tradition?",
+        "options": ["Business leaders and economists", "Scientists and engineers", "John Dewey and Paulo Freire", "Politicians and lawmakers"],
+        "correctIndex": 2,
+        "explanation": "第二段直接提到：This humanistic tradition, rooted in the ideas of thinkers like John Dewey and Paulo Freire（人文主义传统源于杜威和弗莱雷等思想家的理念），选C。"
+      },
+      {
+        "question": "What does the passage suggest about the balance between STEM and humanities?",
+        "options": ["Schools should only teach STEM subjects", "Schools should only teach arts and humanities", "Finding a balance between both approaches is important", "Schools should eliminate all academic subjects"],
+        "correctIndex": 2,
+        "explanation": "最后一段结尾：the answer... lies in finding a balance that honors both the practical and the humanistic dimensions（答案在于找到一个兼顾实用性和人文性的平衡），选C。"
+      }
+    ]
+  },
+  {
+    "examType": "IELTS",
+    "difficulty": 1,
+    "title": "Tourism and Local Communities",
+    "content": "Tourism is one of the world's largest industries, generating billions of dollars annually and employing millions of people worldwide. For many developing countries, tourism represents a vital source of foreign currency and economic development. Popular destinations such as Thailand, Mexico, and Greece depend heavily on income from international visitors.\n\nHowever, the impact of tourism on local communities is not always positive. Mass tourism can lead to overcrowding, environmental degradation, and the loss of traditional ways of life. In some popular destinations, rising property prices driven by tourism have forced local residents out of their homes. Furthermore, many tourism-related jobs are seasonal and poorly paid, providing limited long-term benefits to local workers.\n\nSustainable tourism aims to address these issues by promoting responsible travel practices. This includes supporting local businesses, respecting cultural heritage, and minimizing environmental impact. Many travelers are now seeking authentic experiences that benefit local communities rather than simply consuming mass-produced tourist attractions.",
+    "questions": [
+      {
+        "question": "What is a positive impact of tourism mentioned in the passage?",
+        "options": ["It eliminates all poverty", "It generates income and provides jobs", "It increases property prices for everyone", "It replaces all other industries"],
+        "correctIndex": 1,
+        "explanation": "第一段说：generating billions of dollars annually and employing millions of people worldwide（每年产生数十亿美元收入，雇佣全球数百万人），所以正面影响是创收和就业，选B。"
+      },
+      {
+        "question": "What negative effect of mass tourism is discussed?",
+        "options": ["Improved infrastructure for all", "Better healthcare services", "Local residents being priced out of their homes", "More traditional cultural activities"],
+        "correctIndex": 2,
+        "explanation": "第二段提到：rising property prices driven by tourism have forced local residents out of their homes（旅游推动的房价上涨迫使当地居民搬离家园），选C。"
+      },
+      {
+        "question": "What does sustainable tourism aim to do?",
+        "options": ["Increase the number of tourists as much as possible", "Encourage responsible travel that benefits local communities", "Build more large hotels and resorts", "Eliminate tourism altogether"],
+        "correctIndex": 1,
+        "explanation": "最后一段说：Sustainable tourism aims to address these issues by promoting responsible travel practices（可持续旅游旨在通过推广负责任旅行来解决问题），选B。"
+      }
+    ]
+  },
+  {
+    "examType": "IELTS",
+    "difficulty": 2,
+    "title": "The Rise of Remote Work",
+    "content": "The COVID-19 pandemic fundamentally transformed the way millions of people work, accelerating a shift towards remote working that had been slowly developing for decades. Before 2020, working from home was often viewed with skepticism by employers who worried about productivity and accountability. The pandemic forced a rapid reassessment of these assumptions.\n\nStudies conducted during and after the pandemic have shown that remote work can be highly effective. Many employees report higher job satisfaction, better work-life balance, and increased productivity when working from home. Companies have discovered that they can reduce office costs significantly while maintaining or even improving performance.\n\nHowever, remote work is not without its challenges. Social isolation, difficulties in collaboration, and the blurring of boundaries between work and personal life are common complaints. Junior employees may miss out on mentoring opportunities, and creative brainstorming can be harder to facilitate remotely. The future of work, most experts predict, will likely involve hybrid models that combine the flexibility of remote work with the benefits of in-person interaction.",
+    "questions": [
+      {
+        "question": "What changed employers' attitudes towards remote work according to the passage?",
+        "options": ["New tax policies", "The COVID-19 pandemic", "Union demands", "Student protests"],
+        "correctIndex": 1,
+        "explanation": "第一段说：The COVID-19 pandemic fundamentally transformed... The pandemic forced a rapid reassessment，疫情迫使雇主重新评估远程办公，选B。"
+      },
+      {
+        "question": "What is a disadvantage of remote work mentioned in the passage?",
+        "options": ["Higher office costs", "Longer commuting times", "Social isolation and collaboration difficulties", "Lower productivity for all workers"],
+        "correctIndex": 2,
+        "explanation": "第三段列举了多个缺点：Social isolation, difficulties in collaboration, and the blurring of boundaries（社交孤立、协作困难、工作与生活界限模糊），选C。"
+      },
+      {
+        "question": "What is the predicted future of work according to experts?",
+        "options": ["Everyone will return to offices full-time", "All work will be fully remote", "Hybrid models combining remote and in-person work", "Work will be eliminated by automation"],
+        "correctIndex": 2,
+        "explanation": "最后一段：hybrid models that combine the flexibility of remote work with the benefits of in-person interaction，专家预测未来是混合办公模式，选C。"
+      }
+    ]
+  },
+  {
+    "examType": "IELTS",
+    "difficulty": 3,
+    "title": "The Economics of Happiness",
+    "content": "For decades, economists and policymakers have used Gross Domestic Product (GDP) as the primary measure of a nation's progress and well-being. GDP measures the total value of goods and services produced within a country's borders, and increases in GDP are typically equated with improvements in living standards. However, a growing body of research suggests that beyond a certain point, increases in national wealth do not correspond to increases in reported happiness.\n\nThis finding, known as the Easterlin Paradox, has profound implications for public policy. If economic growth alone does not guarantee greater well-being, governments may need to consider alternative measures of success. Countries like Bhutan have pioneered the concept of Gross National Happiness (GNH), which takes into account factors such as psychological well-being, health, education, cultural diversity, and environmental quality.\n\nCritics of alternative well-being measures argue that they are too subjective and difficult to quantify. However, proponents counter that traditional economic indicators like GDP ignore crucial aspects of human welfare. The debate reflects a broader question about what societies should value: endless economic expansion, or the creation of conditions under which citizens can lead fulfilling lives?",
+    "questions": [
+      {
+        "question": "What is the Easterlin Paradox about?",
+        "options": ["The relationship between population and food supply", "The finding that GDP growth doesn't always increase happiness", "The connection between education and employment", "The effect of technology on productivity"],
+        "correctIndex": 1,
+        "explanation": "第二段开头提到：This finding, known as the Easterlin Paradox，指的是前文说的 beyond a certain point, increases in national wealth do not correspond to increases in reported happiness（财富增长不一定带来幸福感提升），选B。"
+      },
+      {
+        "question": "What does Gross National Happiness (GNH) include that GDP does not?",
+        "options": ["Stock market performance", "Military spending", "Psychological well-being and environmental quality", "International trade volume"],
+        "correctIndex": 2,
+        "explanation": "第二段列举GNH的考量因素：psychological well-being, health, education, cultural diversity, and environmental quality，包含心理健康和环境质量等GDP不考虑的因素，选C。"
+      },
+      {
+        "question": "What is the main criticism of alternative well-being measures?",
+        "options": ["They are too objective and scientific", "They ignore economic growth completely", "They are too subjective and hard to quantify", "They only focus on environmental issues"],
+        "correctIndex": 2,
+        "explanation": "最后一段首句：Critics... argue that they are too subjective and difficult to quantify（批评者认为它们太主观、难以量化），选C。"
+      }
+    ]
+  },
+  {
+    "examType": "KAOYAN",
+    "difficulty": 2,
+    "title": "Artificial Intelligence in Healthcare",
+    "content": "Artificial intelligence is rapidly transforming the healthcare industry, offering new possibilities for diagnosis, treatment, and patient care. Machine learning algorithms can now analyze medical images with accuracy that rivals or exceeds that of human radiologists, detecting early signs of diseases such as cancer that might otherwise go unnoticed. Natural language processing enables computers to read and interpret medical literature at a scale impossible for individual doctors.\n\nDespite these advances, the integration of AI into healthcare raises important ethical and practical questions. Who is responsible when an AI system makes a diagnostic error? How can we ensure that AI algorithms are trained on diverse datasets that do not perpetuate existing health disparities? And how do we maintain the human touch in medicine when machines handle more and more aspects of care?\n\nMost experts agree that AI should augment rather than replace human medical professionals. The ideal scenario is one where AI handles routine tasks and data analysis, freeing up doctors and nurses to spend more time on direct patient interaction and complex decision-making. The challenge lies in designing systems and protocols that facilitate this collaboration rather than undermining the doctor-patient relationship.",
+    "questions": [
+      {
+        "question": "What can AI do in medical diagnosis according to the passage?",
+        "options": ["Replace all doctors completely", "Analyze medical images with accuracy rivaling human radiologists", "Only handle administrative paperwork", "Prescribe medicines without any supervision"],
+        "correctIndex": 1,
+        "explanation": "第一段提到：Machine learning algorithms can now analyze medical images with accuracy that rivals or exceeds that of human radiologists（AI分析医学影像的准确度与放射科医生相当甚至更好），选B。"
+      },
+      {
+        "question": "What ethical concern about AI in healthcare is raised?",
+        "options": ["AI systems are too cheap to operate", "Who is responsible when AI makes an error", "AI can only diagnose one disease", "AI is too slow for medical use"],
+        "correctIndex": 1,
+        "explanation": "第二段第一个问题就是：Who is responsible when an AI system makes a diagnostic error?（AI系统做出错误诊断时谁来负责？），选B。"
+      },
+      {
+        "question": "What is the ideal role of AI in healthcare according to experts?",
+        "options": ["To completely replace doctors and nurses", "To augment human professionals by handling routine tasks", "To only work in research laboratories", "To reduce the number of patients hospitals can serve"],
+        "correctIndex": 1,
+        "explanation": "最后一段：AI should augment rather than replace human medical professionals... AI handles routine tasks... freeing up doctors and nurses，AI应当辅助而非取代人类医护，选B。"
+      }
+    ]
+  },
+  {
+    "examType": "IELTS",
+    "difficulty": 2,
+    "title": "Urban Green Spaces",
+    "content": "As cities around the world continue to expand, the importance of urban green spaces has become increasingly apparent. Parks, gardens, and tree-lined streets are not merely aesthetic enhancements; they provide essential environmental, social, and health benefits to urban populations. Studies have demonstrated that access to green spaces reduces stress, encourages physical activity, and improves mental well-being.\n\nFrom an environmental perspective, urban vegetation plays a crucial role in mitigating the urban heat island effect, where cities become significantly warmer than surrounding rural areas due to the concentration of buildings and paved surfaces. Trees and plants absorb carbon dioxide, filter air pollutants, and reduce stormwater runoff, making cities more resilient to climate change.\n\nHowever, the distribution of green spaces within cities is often unequal. Wealthier neighborhoods typically enjoy more parks and tree cover, while lower-income areas may have limited access to quality green spaces. Urban planners and policymakers are increasingly recognizing the need to address this environmental inequality, ensuring that all residents can benefit from the advantages that green spaces provide.",
+    "questions": [
+      {
+        "question": "What is the urban heat island effect mentioned in the passage?",
+        "options": ["Cities becoming cooler than rural areas", "Cities becoming warmer than surrounding rural areas", "Parks being warmer than city centers", "Buildings getting colder at night"],
+        "correctIndex": 1,
+        "explanation": "第二段解释：the urban heat island effect, where cities become significantly warmer than surrounding rural areas（城市热岛效应即城市比周边农村地区明显更暖），选B。"
+      },
+      {
+        "question": "What environmental benefit do trees provide to cities?",
+        "options": ["They increase stormwater runoff", "They absorb carbon dioxide and filter air pollutants", "They make buildings taller", "They reduce the need for public transport"],
+        "correctIndex": 1,
+        "explanation": "第二段末尾：Trees and plants absorb carbon dioxide, filter air pollutants, and reduce stormwater runoff（树木吸收二氧化碳、过滤空气污染物、减少雨水径流），选B。"
+      },
+      {
+        "question": "What inequality issue does the passage highlight?",
+        "options": ["All neighborhoods have equal access to parks", "Wealthier areas tend to have more green spaces", "Rural areas have too many trees", "Green spaces are too expensive to maintain"],
+        "correctIndex": 1,
+        "explanation": "最后一段：Wealthier neighborhoods typically enjoy more parks and tree cover, while lower-income areas may have limited access（富裕社区通常拥有更多公园和绿化，低收入地区则接触有限），选B。"
+      }
+    ]
+  }
+]

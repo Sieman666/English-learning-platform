@@ -1,0 +1,155 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model User {
+  id           String   @id @default(uuid())
+  phone        String   @unique
+  passwordHash String?
+  role         String   @default("USER")   // USER | ADMIN
+  approved     Boolean  @default(false)    // admin must approve
+  createdAt    DateTime @default(now())
+
+  progress       UserProgress[]
+  wordMastery    WordMastery[]
+  smsCodes       SmsCode[]
+  writingSubs    WritingSubmission[]
+  battleSessions BattleSession[]
+}
+
+model SmsCode {
+  id        String   @id @default(uuid())
+  phone     String
+  code      String
+  used      Boolean  @default(false)
+  expiresAt DateTime
+
+  user   User?  @relation(fields: [userId], references: [id])
+  userId String?
+
+  @@index([phone, code])
+}
+
+model UserProgress {
+  id            String   @id @default(uuid())
+  userId        String
+  examType      String   // KAOYAN | IELTS
+  user          User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  level         Int      @default(1)
+  xp            Int      @default(0)
+  wordsMastered Int      @default(0)
+  totalBattles  Int      @default(0)
+  totalWins     Int      @default(0)
+  bestCombo     Int      @default(0)
+  bossCleared   Int      @default(0)
+  currentStreak Int      @default(0)
+  longestStreak Int      @default(0)
+  lastActiveDate String? // ISO date string
+
+  @@unique([userId, examType])
+}
+
+model Word {
+  id          String  @id @default(uuid())
+  examType    String  // KAOYAN | IELTS
+  word        String
+  phonetic    String?
+  meaning     String
+  example     String?
+  difficulty  Int     @default(1)
+  topic       String?
+  distractors String? // JSON array of 3 distractor Chinese meanings
+
+  mastery     WordMastery[]
+  submissions Submission[]
+
+  @@index([examType, difficulty])
+}
+
+model WordMastery {
+  id            String    @id @default(uuid())
+  userId        String
+  wordId        String
+  masteryLevel  Float     @default(0.0)
+  timesCorrect  Int       @default(0)
+  timesWrong    Int       @default(0)
+  lastSeenAt    DateTime?
+  nextReviewAt  DateTime?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  word Word @relation(fields: [wordId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, wordId])
+  @@index([userId, nextReviewAt])
+}
+
+model BattleSession {
+  id              String   @id @default(uuid())
+  userId          String
+  examType        String
+  mode            String   // EN_TO_CN | CN_TO_EN | LISTENING
+  status          String   @default("IN_PROGRESS")
+  playerHp        Int      @default(5)
+  combo           Int      @default(0)
+  maxCombo        Int      @default(0)
+  enemiesDefeated Int      @default(0)
+  totalXp         Int      @default(0)
+  usedWordIds     String   @default("[]")
+  startedAt       DateTime @default(now())
+  endedAt         DateTime?
+
+  user        User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  submissions Submission[]
+
+  @@index([userId, examType])
+}
+
+model Submission {
+  id          String   @id @default(uuid())
+  sessionId   String
+  wordId      String
+  correct     Boolean
+  userAnswer  String
+  timeSpentMs Int?
+  xpEarned    Int      @default(0)
+
+  session BattleSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  word    Word          @relation(fields: [wordId], references: [id], onDelete: Cascade)
+}
+
+model ReadingPassage {
+  id         String   @id @default(uuid())
+  examType   String
+  year       Int      @default(2024)
+  difficulty Int
+  title      String
+  content    String
+  questions  String   // JSON
+  createdAt  DateTime @default(now())
+
+  @@index([examType, year])
+  @@index([examType, difficulty])
+}
+
+model WritingSubmission {
+  id         String   @id @default(uuid())
+  userId     String
+  examType   String
+  prompt     String
+  essay      String
+  aiScore    Float?
+  aiFeedback String?
+  aiComment  String?
+  aiGoodPoints String?
+  aiWordErrors String?
+  createdAt  DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, examType])
+}

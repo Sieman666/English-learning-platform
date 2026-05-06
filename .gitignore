@@ -33,9 +33,21 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 
+# database - contains user data
+*.db
+*.db-journal
+
+# archives
+*.tar.gz
+
+# deploy config
+.deployignore
+
 # vercel
 .vercel
 
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+/src/generated/prisma
